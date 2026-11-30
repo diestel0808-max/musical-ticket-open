@@ -1,49 +1,26 @@
 {
- "updatedAt": "2026-11-30T22:45+09:00",
+ "updatedAt": "2026-12-01T04:10+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF307151",
-   "title": "그레이하우스 낭독공연",
+   "id": "PF306469",
+   "title": "김의 나라 리딩 쇼케이스",
    "area": "",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "place": "XSCALA(엑스칼라)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307151_261123_110448.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307151",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "place": "엔아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306469_261116_113944.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306469",
    "detail": {
     "age": "만 13세 이상",
     "child": "N",
-    "cast": "박정혁, 선한국, 이병현, 염승윤, 나재엽, 이미경, 공성현 등",
+    "cast": "임진섭, 유낙원, 김대곤, 김현숙, 박유덕, 이은상, 윤현선 등",
     "runtime": "1시간 50분",
     "links": [
      {
       "source": "ticketlink",
       "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67214"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307031",
-   "title": "데카당스 경성",
-   "area": "",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "place": "일지아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307031_261120_103137.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307031",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "김소향, 이충주, 홍지희, 홍성원, 유소리, 김리, 이강준 등",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67096"
+      "url": "https://www.ticketlink.co.kr/product/66987"
      }
     ]
    }
@@ -665,6 +642,72 @@
    }
   },
   {
+   "id": "PF305670",
+   "title": "로미오와 줄리엣",
+   "area": "",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "place": "한전아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305670_261106_131225.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305670",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "남우현, 하성운, 김희재, 박민혁, 이경윤, 이루원, 김수 등",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015424"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66745"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60933"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1770516"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306377",
+   "title": "미드나잇: 액터뮤지션 THE FINAL",
+   "area": "",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "place": "유니플렉스",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306377_261113_142528.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306377",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "임강성, 정지은, 조환지, 박선영, 박슬기, 박유덕, 김도하 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016165"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66923"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF300941",
    "title": "사춘기",
    "area": "대학로",
@@ -973,95 +1016,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF306469",
-   "title": "김의 나라 리딩 쇼케이스",
-   "area": "",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "place": "엔아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306469_261116_113944.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306469",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "임진섭, 유낙원, 김대곤, 김현숙, 박유덕, 이은상, 윤현선 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66987"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF305670",
-   "title": "로미오와 줄리엣",
-   "area": "",
-   "start": "2026-12-01",
-   "end": "2027-01-31",
-   "place": "한전아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305670_261106_131225.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305670",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "남우현, 하성운, 김희재, 박민혁, 이경윤, 이루원, 김수 등",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015424"
-     },
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66745"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60933"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1770516"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306377",
-   "title": "미드나잇: 액터뮤지션 THE FINAL",
-   "area": "",
-   "start": "2026-12-01",
-   "end": "2027-01-31",
-   "place": "유니플렉스",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306377_261113_142528.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306377",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "임강성, 정지은, 조환지, 박선영, 박슬기, 박유덕, 김도하 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016165"
-     },
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66923"
-     }
-    ]
-   }
-  },
   {
    "id": "PF306330",
    "title": "DMZ 낭독공연",
@@ -1672,6 +1626,67 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF302744",
+   "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
+   "area": "",
+   "start": "2026-12-15",
+   "end": "2027-03-01",
+   "place": "홍익대 대학로 아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302744_261007_145953.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302744",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "손승연, 장보람, 김지우, 배수정, 이보람, 한재아, 김지선 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60484"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1749508"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7571"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306954",
+   "title": "아라비안 나이트",
+   "area": "",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "place": "이화여자대학교 삼성홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306954_261119_125001.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306954",
+   "detail": {
+    "age": "만 14세 이상",
+    "child": "N",
+    "cast": "나현우, 이봄소리, 노윤, 서지영, 이정열, 김대종, 김은찬 등",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66887"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -1685,13 +1700,13 @@
    "age": "전체 관람가"
   },
   {
-   "id": "PF305951",
-   "title": "제11회 한국뮤지컬어워즈, 뮤이어 (MU: YEAR) 콘서트",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "place": "이화여자대학교 삼성홀",
-   "age": ""
+   "id": "PF305853",
+   "title": "호두까기인형 [서울 종로]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-01",
+   "end": "2027-01-03",
+   "place": "서연아트홀 (구. 인아소극장)",
+   "age": "24개월 이상"
   },
   {
    "id": "PF304512",
@@ -1865,15 +1880,6 @@
    "age": ""
   },
   {
-   "id": "PF236674",
-   "title": "썸데이 [대학로]",
-   "reason": "오픈런",
-   "start": "2024-03-16",
-   "end": "2026-11-30",
-   "place": "대학로 무하아트센터",
-   "age": ""
-  },
-  {
    "id": "PF236349",
    "title": "난타 [홍대]",
    "reason": "오픈런",
@@ -1889,15 +1895,6 @@
    "start": "2021-12-02",
    "end": "2027-03-31",
    "place": "명동난타극장",
-   "age": ""
-  },
-  {
-   "id": "PF173894",
-   "title": "프리즌 [H씨어터]",
-   "reason": "오픈런",
-   "start": "2021-05-01",
-   "end": "2026-11-30",
-   "place": "에이치씨어터",
    "age": ""
   },
   {
@@ -1943,15 +1940,6 @@
    "start": "2026-12-06",
    "end": "2026-12-06",
    "place": "롯데백화점 [영등포]",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF305853",
-   "title": "호두까기인형 [서울 종로]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-01",
-   "end": "2027-01-03",
-   "place": "서연아트홀 (구. 인아소극장)",
    "age": "24개월 이상"
   },
   {
