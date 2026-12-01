@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-01T07:29+09:00",
- "ok": true,
+ "ok": false,
  "items": [
   {
    "id": "PF306469",
@@ -2059,5 +2059,6 @@
    "place": "세종문화회관",
    "age": "만 4세 이상"
   }
- ]
+ ],
+ "error": "<urlopen error timed out>"
 }
