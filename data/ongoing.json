@@ -1,30 +1,7 @@
 {
- "updatedAt": "2026-12-01T19:57+09:00",
+ "updatedAt": "2026-12-02T01:05+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF306469",
-   "title": "김의 나라 리딩 쇼케이스",
-   "area": "",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "place": "엔아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306469_261116_113944.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306469",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "임진섭, 유낙원, 김대곤, 김현숙, 박유덕, 이은상, 윤현선 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66987"
-     }
-    ]
-   }
-  },
   {
    "id": "PF302368",
    "title": "요셉전",
@@ -1710,6 +1687,77 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF306205",
+   "title": "샤이닝",
+   "area": "대학로",
+   "start": "2026-12-16",
+   "end": "2027-03-07",
+   "place": "티오엠씨어터(구. 문화공간필링)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306205_261112_111604.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306205",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "최호승, 양지원, 유태율, 이한솔, 김서환, 김경록, 최호승 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66907"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61103"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF304068",
+   "title": "앨런 튜링",
+   "area": "대학로",
+   "start": "2026-12-16",
+   "end": "2027-03-14",
+   "place": "예스24아트원(구.대학로아트원씨어터)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304068_261021_154834.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304068",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "주민진, 박규원, 유승현, 조성윤, 박두호, 조훈, 곽민수",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26014988"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60658"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1759744"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79594"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7609"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -1732,12 +1780,39 @@
    "age": "24개월 이상"
   },
   {
+   "id": "PF305121",
+   "title": "빨간모자와 크리스마스",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-02",
+   "end": "2026-12-27",
+   "place": "경복궁아트홀",
+   "age": "36개월 이상"
+  },
+  {
    "id": "PF304512",
    "title": "김동완의 뮤지컬 콘서트",
    "reason": "콘서트 등 뮤지컬 아님",
    "start": "2026-10-30",
    "end": "2026-12-11",
    "place": "웨스트브릿지 라이브홀",
+   "age": ""
+  },
+  {
+   "id": "PF304181",
+   "title": "국립정동극장 예술단, 아리랑",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-02",
+   "end": "2026-12-27",
+   "place": "국립정동극장",
+   "age": "5세 이상"
+  },
+  {
+   "id": "PF304105",
+   "title": "아기상어 쿵짝쿵짝 뮤지컬 [서울 영등포]",
+   "reason": "아동·가족(제목)",
+   "start": "2026-12-02",
+   "end": "2027-03-28",
+   "place": "영등포 타임스퀘어",
    "age": ""
   },
   {
@@ -1766,6 +1841,15 @@
    "end": "2026-12-31",
    "place": "국립중앙박물관 극장 용",
    "age": "36개월 이상"
+  },
+  {
+   "id": "PF300947",
+   "title": "산타와 루돌프 [서울 양천]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-02",
+   "end": "2026-12-27",
+   "place": "한국방송회관 코바코홀 (구. 브로드홀)",
+   "age": "24개월 이상"
   },
   {
    "id": "PF298148",
@@ -1811,6 +1895,15 @@
    "end": "2026-12-31",
    "place": "틴틴홀",
    "age": ""
+  },
+  {
+   "id": "PF282162",
+   "title": "서울시뮤지컬단, 크리스마스 캐럴",
+   "reason": "아동(관람연령)",
+   "start": "2026-12-02",
+   "end": "2026-12-27",
+   "place": "세종문화회관",
+   "age": "만 4세 이상"
   },
   {
    "id": "PF276055",
@@ -1993,15 +2086,6 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF305121",
-   "title": "빨간모자와 크리스마스",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "경복궁아트홀",
-   "age": "36개월 이상"
-  },
-  {
    "id": "PF304842",
    "title": "쏠티와 함께: 비긴즈",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2009,24 +2093,6 @@
    "end": "2026-12-12",
    "place": "CTS아트홀",
    "age": "만 5세 이상"
-  },
-  {
-   "id": "PF304181",
-   "title": "국립정동극장 예술단, 아리랑",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "국립정동극장",
-   "age": "5세 이상"
-  },
-  {
-   "id": "PF304105",
-   "title": "아기상어 쿵짝쿵짝 뮤지컬 [서울 영등포]",
-   "reason": "아동·가족(제목)",
-   "start": "2026-12-02",
-   "end": "2027-03-28",
-   "place": "영등포 타임스퀘어",
-   "age": ""
   },
   {
    "id": "PF303993",
@@ -2074,15 +2140,6 @@
    "age": "전체 관람가"
   },
   {
-   "id": "PF300947",
-   "title": "산타와 루돌프 [서울 양천]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "한국방송회관 코바코홀 (구. 브로드홀)",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF300900",
    "title": "로보카폴리: 브룸스타운의 에너지를 지켜라! [서울 영등포]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2108,15 +2165,6 @@
    "end": "2026-12-13",
    "place": "양천문화회관",
    "age": "전체 관람가"
-  },
-  {
-   "id": "PF282162",
-   "title": "서울시뮤지컬단, 크리스마스 캐럴",
-   "reason": "아동(관람연령)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "세종문화회관",
-   "age": "만 4세 이상"
   }
  ]
 }
