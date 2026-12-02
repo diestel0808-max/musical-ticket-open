@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-02T11:25+09:00",
- "ok": true,
+ "ok": false,
  "items": [
   {
    "id": "PF302368",
@@ -2166,5 +2166,6 @@
    "place": "양천문화회관",
    "age": "전체 관람가"
   }
- ]
+ ],
+ "error": "<urlopen error timed out>"
 }
