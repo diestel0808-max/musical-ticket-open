@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-04T00:08+09:00",
- "ok": true,
+ "ok": false,
  "items": [
   {
    "id": "PF304765",
@@ -2211,5 +2211,6 @@
    "place": "양천문화회관",
    "age": "전체 관람가"
   }
- ]
+ ],
+ "error": "HTTP Error 400: Bad Request"
 }
