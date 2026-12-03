@@ -1,41 +1,26 @@
 {
- "updatedAt": "2026-12-02T20:00+09:00",
- "ok": false,
+ "updatedAt": "2026-12-03T11:23+09:00",
+ "ok": true,
  "items": [
   {
-   "id": "PF302368",
-   "title": "요셉전",
-   "area": "대학로",
-   "start": "2026-11-02",
-   "end": "2026-12-02",
-   "place": "아트하우스",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302368_261002_140512.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302368",
+   "id": "PF306330",
+   "title": "DMZ 낭독공연",
+   "area": "",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "place": "홍익대 대학로 아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306330_261113_105132.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306330",
    "detail": {
-    "age": "만 7세 이상",
+    "age": "만 11세 이상",
     "child": "N",
-    "cast": "정지환, 지강혁, 조지환, 성보람, 김연수, 유민정, 박혜민 등",
-    "runtime": "1시간 30분",
+    "cast": "차지현, 박경호, 지현준, 강기둥, 김우성, 김민규, 김예환 등",
+    "runtime": "2시간 10분",
     "links": [
      {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26014168"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1741250"
-     },
-     {
-      "source": "",
-      "name": "대학로티켓닷컴",
-      "url": "http://www.maketicket.co.kr/ticket/GD31110"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7427"
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66949"
      }
     ]
    }
@@ -817,6 +802,39 @@
    }
   },
   {
+   "id": "PF302677",
+   "title": "미세스 다웃파이어",
+   "area": "서울",
+   "start": "2026-12-03",
+   "end": "2027-02-21",
+   "place": "GS아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302677_261007_113759.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302677",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "황정민, 정성화, 정상훈, 박혜나, 장은아, 이지훈, 김다현 등",
+    "runtime": "2시간 55분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26014015"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66039"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1749684"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF291533",
    "title": "빨래: 32차 프로덕션",
    "area": "",
@@ -993,62 +1011,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF306330",
-   "title": "DMZ 낭독공연",
-   "area": "",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "place": "홍익대 대학로 아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306330_261113_105132.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306330",
-   "detail": {
-    "age": "만 11세 이상",
-    "child": "N",
-    "cast": "차지현, 박경호, 지현준, 강기둥, 김우성, 김민규, 김예환 등",
-    "runtime": "2시간 10분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66949"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF302677",
-   "title": "미세스 다웃파이어",
-   "area": "서울",
-   "start": "2026-12-03",
-   "end": "2027-02-21",
-   "place": "GS아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302677_261007_113759.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302677",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "황정민, 정성화, 정상훈, 박혜나, 장은아, 이지훈, 김다현 등",
-    "runtime": "2시간 55분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26014015"
-     },
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66039"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1749684"
-     }
-    ]
-   }
-  },
   {
    "id": "PF303043",
    "title": "스위니토드 (SWEENEY TODD)",
@@ -1758,6 +1720,67 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF307103",
+   "title": "비도크",
+   "area": "대학로",
+   "start": "2026-12-17",
+   "end": "2026-12-27",
+   "place": "공간아울",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307103_261120_142735.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307103",
+   "detail": {
+    "age": "10세 이상",
+    "child": "N",
+    "cast": "손슬기, 석우성, 김늘봄, 김성민",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016739"
+     },
+     {
+      "source": "",
+      "name": "나눔티켓",
+      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14228"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1780428"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7584"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306608",
+   "title": "킬링 맥벌스",
+   "area": "대학로",
+   "start": "2026-12-17",
+   "end": "2027-01-03",
+   "place": "소극장 공유",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306608_261116_170819.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306608",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "이여진, 유호인, 전종혁, 남도윤, 오혜민, 김여름, 임종우 등",
+    "runtime": "1시간",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016385"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -2175,6 +2198,5 @@
    "place": "양천문화회관",
    "age": "전체 관람가"
   }
- ],
- "error": "<urlopen error timed out>"
+ ]
 }
