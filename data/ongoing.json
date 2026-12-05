@@ -1,7 +1,30 @@
 {
- "updatedAt": "2026-12-05T21:00+09:00",
+ "updatedAt": "2026-12-06T00:37+09:00",
  "ok": true,
  "items": [
+  {
+   "id": "PF305056",
+   "title": "Licht: Christmas Prelude",
+   "area": "",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "place": "푸르지오아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305056_261102_131537.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305056",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "박은미, 김성식, 김리안, 장윤석, 강하온, 김수호",
+    "runtime": "1시간 55분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015550"
+     }
+    ]
+   }
+  },
   {
    "id": "PF304765",
    "title": "붓다, 세상의 길을 묻다",
@@ -1116,29 +1139,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF305056",
-   "title": "Licht: Christmas Prelude",
-   "area": "",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "place": "푸르지오아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305056_261102_131537.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305056",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "박은미, 김성식, 김리안, 장윤석, 강하온, 김수호",
-    "runtime": "1시간 55분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015550"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF304963",
    "title": "윌리엄과 윌리엄의 윌리엄들",
    "area": "",
@@ -1874,6 +1874,15 @@
    "age": "전체 관람가"
   },
   {
+   "id": "PF305859",
+   "title": "미녀와 야수 [서울 영등포]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "place": "롯데백화점 [영등포]",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF305853",
    "title": "호두까기인형 [서울 종로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2234,11 +2243,11 @@
    "age": ""
   },
   {
-   "id": "PF305859",
-   "title": "미녀와 야수 [서울 영등포]",
+   "id": "PF305862",
+   "title": "산타클로스와 브레멘 음악대 [서울 영등포]",
    "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
    "place": "롯데백화점 [영등포]",
    "age": "24개월 이상"
   },
@@ -2276,6 +2285,15 @@
    "start": "2026-12-18",
    "end": "2026-12-19",
    "place": "구름아래소극장",
+   "age": ""
+  },
+  {
+   "id": "PF304687",
+   "title": "집들이 콘서트 #51 in GAC. 삼타클로스",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "place": "강동아트센터",
    "age": ""
   },
   {
