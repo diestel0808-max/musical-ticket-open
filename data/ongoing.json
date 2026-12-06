@@ -1,106 +1,7 @@
 {
- "updatedAt": "2026-12-06T20:58+09:00",
+ "updatedAt": "2026-12-07T00:39+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF305056",
-   "title": "Licht: Christmas Prelude",
-   "area": "",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "place": "푸르지오아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305056_261102_131537.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305056",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "박은미, 김성식, 김리안, 장윤석, 강하온, 김수호",
-    "runtime": "1시간 55분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015550"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF304765",
-   "title": "붓다, 세상의 길을 묻다",
-   "area": "대학로",
-   "start": "2026-11-12",
-   "end": "2026-12-06",
-   "place": "후암스테이지",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304765_261028_163235.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304765",
-   "detail": {
-    "age": "만 12세 이상",
-    "child": "N",
-    "cast": "김현중, 김진만, 문정미, 윤석배, 김용현, 신현희, 최우성 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015595"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF298593",
-   "title": "아나키스트",
-   "area": "대학로",
-   "start": "2026-09-15",
-   "end": "2026-12-06",
-   "place": "예스24아트원(구.대학로아트원씨어터)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF298593_260814_161438.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF298593",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "김도빈, 최호승, 이진혁, 이지연, 정재환, 정우연, 박좌헌 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/64924"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/59694"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1716360"
-     },
-     {
-      "source": "",
-      "name": "대학로티켓닷컴",
-      "url": "http://www.maketicket.co.kr/ticket/GD30964"
-     },
-     {
-      "source": "",
-      "name": "코스타(Coaster)",
-      "url": "https://ticket.co-star.kr/shop/item.php?it_id=1790584776"
-     },
-     {
-      "source": "",
-      "name": "클립서비스",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79376"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7408"
-     }
-    ]
-   }
-  },
   {
    "id": "PF305887",
    "title": "어림없는 청춘",
@@ -1856,15 +1757,6 @@
  ],
  "excluded": [
   {
-   "id": "PF307839",
-   "title": "산타와루돌프의 크리스마스 기적",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "place": "꿈의숲아트센터",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF307713",
    "title": "구둣방 할아버지 [서울 금천]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1872,15 +1764,6 @@
    "end": "2027-01-17",
    "place": "레미어린이극장 [금천]",
    "age": "전체 관람가"
-  },
-  {
-   "id": "PF305859",
-   "title": "미녀와 야수 [서울 영등포]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "place": "롯데백화점 [영등포]",
-   "age": "24개월 이상"
   },
   {
    "id": "PF305853",
@@ -1926,15 +1809,6 @@
    "end": "2027-03-28",
    "place": "영등포 타임스퀘어",
    "age": ""
-  },
-  {
-   "id": "PF303993",
-   "title": "산타와 루돌프의 크리스마스 기적 [서울 강북]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "place": "꿈의숲아트센터",
-   "age": "24개월 이상"
   },
   {
    "id": "PF303587",
