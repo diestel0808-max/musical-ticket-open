@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:32+09:00",
+ "updatedAt": "2026-12-07T17:10+09:00",
  "ok": true,
  "items": [
   {
@@ -1600,6 +1600,29 @@
    }
   },
   {
+   "id": "PF308301",
+   "title": "뮤지컬 리딩 쇼케이스, 향란",
+   "area": "",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "place": "XSCALA(엑스칼라)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308301",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "이효은, 정동화, 홍주찬, 안세하, 박상준, 김한빈, 신진경 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67486"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF307103",
    "title": "비도크",
    "area": "대학로",
@@ -2052,6 +2075,15 @@
    "end": "2027-03-31",
    "place": "명동난타극장",
    "age": ""
+  },
+  {
+   "id": "PF308325",
+   "title": "서리풀악동문화공연, 산타와 루돌프 (12월)",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "place": "서초문화예술회관(구. 서초구민회관)",
+   "age": "24개월 이상"
   },
   {
    "id": "PF308193",
