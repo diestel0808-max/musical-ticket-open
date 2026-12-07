@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:10+09:00",
+ "updatedAt": "2026-12-07T22:32+09:00",
  "ok": true,
  "items": [
   {
@@ -1712,6 +1712,29 @@
       "source": "",
       "name": "클립서비스",
       "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79588"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308371",
+   "title": "서초 송년음악회: 크리스마스 in 서초",
+   "area": "",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "place": "서초문화예술회관(구. 서초구민회관)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308371",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "마이클 리, 백형훈, 임정모, 윤형렬, 박혜민 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61456"
      }
     ]
    }
