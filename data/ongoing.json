@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T23:30+09:00",
+ "updatedAt": "2026-12-09T03:23+09:00",
  "ok": true,
  "items": [
   {
@@ -102,6 +102,29 @@
       "source": "",
       "name": "타임티켓",
       "url": "https://timeticket.co.kr/product/7447"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306963",
+   "title": "제2회 N뮤즈페스티벌, 오늘도 빨간 불",
+   "area": "",
+   "start": "2026-12-09",
+   "end": "2026-12-13",
+   "place": "나인진홀 (구.청년극장)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306963_261119_132342.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306963",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "김근하, 김리, 정지영, 배하임, 이수연, 장수정, 성정문 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016688"
      }
     ]
    }
@@ -815,6 +838,39 @@
    }
   },
   {
+   "id": "PF305507",
+   "title": "아가사 AGATHA",
+   "area": "대학로",
+   "start": "2026-12-09",
+   "end": "2027-02-28",
+   "place": "NOL 서경스퀘어(구. 서경대학교 공연예술센터)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305507_261105_103416.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305507",
+   "detail": {
+    "age": "만 11세 이상",
+    "child": "N",
+    "cast": "최수진, 백은혜, 이정화, 김재범, 고상호, 윤소호, 원형훈 등",
+    "runtime": "2시간 15분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015729"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60940"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1773797"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF304963",
    "title": "윌리엄과 윌리엄의 윌리엄들",
    "area": "",
@@ -957,6 +1013,39 @@
       "source": "",
       "name": "클립서비스",
       "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79496"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF305499",
+   "title": "풍월주",
+   "area": "",
+   "start": "2026-12-09",
+   "end": "2027-03-01",
+   "place": "플러스씨어터(구. 컬처스페이스 엔유)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305499_261105_101442.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305499",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "임태현, 황건우, 홍성민, 윤석호, 황재하, 최하람, 송문선 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66746"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60967"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1772476"
      }
     ]
    }
@@ -1110,95 +1199,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF305507",
-   "title": "아가사 AGATHA",
-   "area": "대학로",
-   "start": "2026-12-09",
-   "end": "2027-02-28",
-   "place": "NOL 서경스퀘어(구. 서경대학교 공연예술센터)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305507_261105_103416.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305507",
-   "detail": {
-    "age": "만 11세 이상",
-    "child": "N",
-    "cast": "최수진, 백은혜, 이정화, 김재범, 고상호, 윤소호, 원형훈 등",
-    "runtime": "2시간 15분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015729"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60940"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1773797"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306963",
-   "title": "제2회 N뮤즈페스티벌, 오늘도 빨간 불",
-   "area": "",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
-   "place": "나인진홀 (구.청년극장)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306963_261119_132342.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306963",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "김근하, 김리, 정지영, 배하임, 이수연, 장수정, 성정문 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016688"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF305499",
-   "title": "풍월주",
-   "area": "",
-   "start": "2026-12-09",
-   "end": "2027-03-01",
-   "place": "플러스씨어터(구. 컬처스페이스 엔유)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305499_261105_101442.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305499",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "임태현, 황건우, 홍성민, 윤석호, 황재하, 최하람, 송문선 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66746"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60967"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1772476"
-     }
-    ]
-   }
-  },
   {
    "id": "PF304889",
    "title": "가장 보편의 환상",
@@ -1895,6 +1895,90 @@
       "source": "",
       "name": "클립서비스",
       "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308063",
+   "title": "CHRISTMAS EVE EVE",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "place": "거암아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308063_261203_102003.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308063",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "이응광, 존 아이젠, 다움, 이소영",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67467"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306847",
+   "title": "리플리",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2027-03-01",
+   "place": "홍익대 대학로 아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306847_261118_151024.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306847",
+   "detail": {
+    "age": "15세 이상",
+    "child": "N",
+    "cast": "현석준, 안지환, 이준형, 한상훈, 황휘순, 김수호",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67069"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1781394"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF305999",
+   "title": "얼음나무 숲",
+   "area": "대학로",
+   "start": "2026-12-23",
+   "end": "2027-03-14",
+   "place": "동덕여대공연예술센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305999_261110_150237.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305999",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "김종구, 기세중, 홍승안, 정민, 박선영, 박정혁, 노희찬 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66844"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61028"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1775235"
      }
     ]
    }
