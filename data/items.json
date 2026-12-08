@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-09T06:20+09:00",
+ "updatedAt": "2026-12-09T08:37+09:00",
  "sources": {
   "nol": {
    "ok": true,
    "count": 15,
-   "at": "2026-12-09T06:20+09:00"
+   "at": "2026-12-09T08:37+09:00"
   },
   "ticketlink": {
    "ok": true,
    "count": 11,
-   "at": "2026-12-09T06:20+09:00"
+   "at": "2026-12-09T08:37+09:00"
   },
   "yes24": {
-   "ok": true,
-   "count": 85,
-   "at": "2026-12-09T06:20+09:00"
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-09T08:37+09:00"
   }
  },
  "items": [
@@ -5218,7 +5218,7 @@
    "age": "10세 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-04T10:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16068-43010",
@@ -5239,7 +5239,7 @@
    "age": "",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-01T11:27+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16112-43251",
@@ -5260,7 +5260,7 @@
    "age": "8세이상 관람가능",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-07T12:32+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16055-43227",
@@ -5281,7 +5281,7 @@
    "age": "10세 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-04T10:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16074-43042",
@@ -5302,7 +5302,7 @@
    "age": "중학생 이상 관람가(14세 이상 관람가)",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-01T19:56+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66686",
@@ -5320,7 +5320,7 @@
    "age": "중학생 이상 관람가(14세 이상 관람가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-01T19:56+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16055-43226",
@@ -5341,7 +5341,7 @@
    "age": "10세 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-04T10:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66730",
@@ -5362,7 +5362,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-07T17:09+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66705",
@@ -5386,7 +5386,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-03T11:22+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "yes24:18922",
@@ -5436,7 +5436,7 @@
    "age": "초등학생이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66721",
@@ -5460,7 +5460,7 @@
    "age": "초등학생 이상 관람가 (2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66731",
@@ -5484,7 +5484,7 @@
    "age": "초등학생 이상 관람가 (미취학 입장불가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-07T17:09+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "yes24:18937",
@@ -5555,7 +5555,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-03T16:16+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66713",
@@ -5579,7 +5579,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-03T16:16+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "yes24:18924",
@@ -5651,7 +5651,7 @@
    "age": "8세 이상 관람가 (2026년 기준 2019년 포함 이전 출생자, 2027년 기준 2020년 포함 이전 출생",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66735",
@@ -5675,7 +5675,7 @@
    "age": "14세 이상 관람가 (2026년 공연 기준, 2013년생 포함 이전 출생자 / 2027년 공연 기준, 201",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-07T17:09+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "yes24:18938",
@@ -5751,7 +5751,7 @@
    "age": "10세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "yes24:18939",
@@ -5820,7 +5820,7 @@
    "age": "160분",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-05T12:39+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16076-43284",
@@ -5841,7 +5841,7 @@
    "age": "전체관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-07T12:32+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16129-43342",
@@ -5862,7 +5862,7 @@
    "age": "",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-08T11:14+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16130-43344",
@@ -5883,7 +5883,7 @@
    "age": "초등학생이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-08T11:14+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66665",
@@ -5904,7 +5904,7 @@
    "age": "10세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-27T17:31+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16088-43389",
@@ -5925,7 +5925,7 @@
    "age": "8세이상 관람가능",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-08T16:44+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "nol:16135-43382",
@@ -5946,7 +5946,7 @@
    "age": "14세 이상 (2026년 공연 : 2013년생 출생자까지/ 2027년 공연: 2014년생 출생자까지) (고등",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-08T16:44+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   },
   {
    "id": "ticketlink:66738",
@@ -5964,7 +5964,7 @@
    "age": "145분 (인터미션 20분)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-08T16:44+09:00",
-   "lastSeenAt": "2026-12-09T06:20+09:00"
+   "lastSeenAt": "2026-12-09T08:37+09:00"
   }
  ]
 }
