@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:47+09:00",
+ "updatedAt": "2026-12-09T20:21+09:00",
  "ok": true,
  "items": [
   {
@@ -1679,6 +1679,29 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26016385"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308520",
+   "title": "녹녹 (KNOCK KNOCK)",
+   "area": "",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "place": "서울대학교",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308520",
+   "detail": {
+    "age": "만 8세 이상",
+    "child": "N",
+    "cast": "박세은, 김시안, 박소민, 김한휘",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/5/bizes/1791541"
      }
     ]
    }
