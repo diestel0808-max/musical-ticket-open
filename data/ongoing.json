@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T08:38+09:00",
+ "updatedAt": "2026-12-09T15:47+09:00",
  "ok": true,
  "items": [
   {
@@ -1717,6 +1717,29 @@
    }
   },
   {
+   "id": "PF308575",
+   "title": "동망: 낙타산의 가을",
+   "area": "대학로",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "place": "더 씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308575",
+   "detail": {
+    "age": "만 6세 이상",
+    "child": "N",
+    "cast": "김창완, 김승현, 문시연, 석우성, 이채연, 이예소, 이정훈 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017483"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF308371",
    "title": "서초 송년음악회: 크리스마스 in 서초",
    "area": "",
@@ -1796,6 +1819,34 @@
       "source": "",
       "name": "타임티켓",
       "url": "https://timeticket.co.kr/product/7619"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307133",
+   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
+   "area": "",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "place": "소극장 성북오름",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307133",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015888"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1769603"
      }
     ]
    }
@@ -1979,6 +2030,29 @@
       "source": "",
       "name": "네이버N예약",
       "url": "https://booking.naver.com/booking/12/bizes/1775235"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308540",
+   "title": "현혹 낭독공연",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "place": "성수아트홀(성수문화복지회관)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308540_261209_105711.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308540",
+   "detail": {
+    "age": "8세 이상",
+    "child": "N",
+    "cast": "차윤해, 이지연, 박민성, 홍륜희, 이종영, 김종현, 조현수 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017502"
      }
     ]
    }
@@ -2334,7 +2408,7 @@
    "start": "2026-12-12",
    "end": "2026-12-26",
    "place": "용산아트홀",
-   "age": "만 6세 이상"
+   "age": "7세 이상"
   },
   {
    "id": "PF306345",
