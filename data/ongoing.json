@@ -1,7 +1,53 @@
 {
- "updatedAt": "2026-12-09T20:21+09:00",
+ "updatedAt": "2026-12-10T01:49+09:00",
  "ok": true,
  "items": [
+  {
+   "id": "PF307887",
+   "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
+   "area": "",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "place": "강남씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307887_261201_105047.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307887",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "이아름솔, 김환희",
+    "runtime": "1시간",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016959"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF304889",
+   "title": "가장 보편의 환상",
+   "area": "",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "place": "오류아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304889_261030_105757.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304889",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "강인수, 이수정, 임소라, 이성진, 홍준기, 권릴리",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015570"
+     }
+    ]
+   }
+  },
   {
    "id": "PF305887",
    "title": "어림없는 청춘",
@@ -148,6 +194,29 @@
       "source": "ticketlink",
       "name": "티켓링크",
       "url": "https://www.ticketlink.co.kr/product/66090"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307234",
+   "title": "황금세계",
+   "area": "",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "place": "강서아트리움",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307234_261123_151734.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307234",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "백진우, 조미선, 김유나, 양동주, 권성민, 고민재, 이평 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016839"
      }
     ]
    }
@@ -1199,75 +1268,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF304889",
-   "title": "가장 보편의 환상",
-   "area": "",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "place": "오류아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304889_261030_105757.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304889",
-   "detail": {
-    "age": "만 12세 이상",
-    "child": "N",
-    "cast": "강인수, 이수정, 임소라, 이성진, 홍준기, 권릴리",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015570"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307887",
-   "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
-   "area": "",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "place": "강남씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307887_261201_105047.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307887",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "이아름솔, 김환희",
-    "runtime": "1시간",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016959"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307234",
-   "title": "황금세계",
-   "area": "",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "place": "강서아트리움",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307234_261123_151734.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307234",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "백진우, 조미선, 김유나, 양동주, 권성민, 고민재, 이평 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016839"
-     }
-    ]
-   }
-  },
   {
    "id": "PF307079",
    "title": "선택할 수 없는 시대",
@@ -2470,6 +2470,24 @@
    "age": "24개월 이상"
   },
   {
+   "id": "PF305478",
+   "title": "베베핀, 두근두근 새친구 [서울 영등포]",
+   "reason": "아동·가족(제목)",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "place": "영등포아트홀",
+   "age": ""
+  },
+  {
+   "id": "PF305108",
+   "title": "엄마가 유령이 되었어!",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-03-01",
+   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
+   "age": "전체 관람가"
+  },
+  {
    "id": "PF304842",
    "title": "쏠티와 함께: 비긴즈",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2477,6 +2495,15 @@
    "end": "2026-12-12",
    "place": "CTS아트홀",
    "age": "만 5세 이상"
+  },
+  {
+   "id": "PF304789",
+   "title": "한글용사 아이야 라이브ver. 달라도 친구야! [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-01-10",
+   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
+   "age": "24개월 이상"
   },
   {
    "id": "PF304758",
@@ -2495,6 +2522,15 @@
    "end": "2026-12-19",
    "place": "강동아트센터",
    "age": ""
+  },
+  {
+   "id": "PF304747",
+   "title": "콩쥐팥쥐 [서울 송파]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-01-31",
+   "place": "롯데월드",
+   "age": "24개월 이상"
   },
   {
    "id": "PF304711",
