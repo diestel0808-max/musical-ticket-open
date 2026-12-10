@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-10T23:28+09:00",
+ "updatedAt": "2026-12-11T03:17+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF307887",
-   "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
+   "id": "PF307590",
+   "title": "이상의 이상",
    "area": "",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "place": "강남씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307887_261201_105047.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307887",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "place": "블라인드아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307590_261126_162006.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307590",
    "detail": {
-    "age": "만 7세 이상",
+    "age": "8세 이상",
     "child": "N",
-    "cast": "이아름솔, 김환희",
-    "runtime": "1시간",
+    "cast": "박해성, 이성연, 손동진, 신경준, 조성인",
+    "runtime": "40분",
     "links": [
      {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016959"
+      "source": "",
+      "name": "플레이티켓",
+      "url": "http://playticket.co.kr/nav/detail.html?idx=4813"
      }
     ]
    }
@@ -44,6 +44,29 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26015570"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307079",
+   "title": "선택할 수 없는 시대",
+   "area": "",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "place": "다케이씨어터 (구. 창조소극장)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307079_261120_132724.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307079",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "김보연, 김성아, 김영서, 박선우, 서영민, 오정석, 이준 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016699"
      }
     ]
    }
@@ -1120,6 +1143,39 @@
    }
   },
   {
+   "id": "PF304574",
+   "title": "인간실격: 사양 편",
+   "area": "",
+   "start": "2026-12-11",
+   "end": "2027-03-07",
+   "place": "예스24 스테이지(구. DCF대명문화공장)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304574_261027_130640.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304574",
+   "detail": {
+    "age": "만 14세 이상",
+    "child": "N",
+    "cast": "안재영, 박정원, 정재환, 박수야, 김주연, 박세연, 강정우 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66527"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60772"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1764038"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF302516",
    "title": "레베카",
    "area": "서울",
@@ -1268,85 +1324,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF307079",
-   "title": "선택할 수 없는 시대",
-   "area": "",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "place": "다케이씨어터 (구. 창조소극장)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307079_261120_132724.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307079",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "김보연, 김성아, 김영서, 박선우, 서영민, 오정석, 이준 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016699"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307590",
-   "title": "이상의 이상",
-   "area": "",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "place": "블라인드아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307590_261126_162006.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307590",
-   "detail": {
-    "age": "8세 이상",
-    "child": "N",
-    "cast": "박해성, 이성연, 손동진, 신경준, 조성인",
-    "runtime": "40분",
-    "links": [
-     {
-      "source": "",
-      "name": "플레이티켓",
-      "url": "http://playticket.co.kr/nav/detail.html?idx=4813"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF304574",
-   "title": "인간실격: 사양 편",
-   "area": "",
-   "start": "2026-12-11",
-   "end": "2027-03-07",
-   "place": "예스24 스테이지(구. DCF대명문화공장)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304574_261027_130640.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304574",
-   "detail": {
-    "age": "만 14세 이상",
-    "child": "N",
-    "cast": "안재영, 박정원, 정재환, 박수야, 김주연, 박세연, 강정우 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66527"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60772"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1764038"
-     }
-    ]
-   }
-  },
   {
    "id": "PF306009",
    "title": "공연단체ON 4번째 프로젝트, 이솝이야기",
@@ -2092,6 +2069,15 @@
    "age": "전체 관람가"
   },
   {
+   "id": "PF306323",
+   "title": "두들팝 [서울 광진]",
+   "reason": "오픈런",
+   "start": "2026-12-11",
+   "end": "2027-01-31",
+   "place": "상상나라극장",
+   "age": ""
+  },
+  {
    "id": "PF305853",
    "title": "호두까기인형 [서울 종로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2443,15 +2429,6 @@
    "age": ""
   },
   {
-   "id": "PF306323",
-   "title": "두들팝 [서울 광진]",
-   "reason": "오픈런",
-   "start": "2026-12-11",
-   "end": "2027-01-31",
-   "place": "상상나라극장",
-   "age": ""
-  },
-  {
    "id": "PF305936",
    "title": "뮤지컬배우 정다예 10주년 콘서트: 다 예쁜, 다예 뿐!",
    "reason": "콘서트 등 뮤지컬 아님",
@@ -2551,6 +2528,15 @@
    "age": ""
   },
   {
+   "id": "PF304280",
+   "title": "루돌프와 산타할아버지 [서울 강북]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "place": "꿈의숲아트센터",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF303978",
    "title": "산타와 빈양말 [서울 광진]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2587,6 +2573,15 @@
    "age": "12개월 이상"
   },
   {
+   "id": "PF302607",
+   "title": "산타와 루돌프 [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "place": "예림당아트홀",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF302211",
    "title": "호두까기인형 [서울 광진]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2621,6 +2616,15 @@
    "end": "2026-12-12",
    "place": "서대문문화체육회관",
    "age": "24개월 이상"
+  },
+  {
+   "id": "PF300101",
+   "title": "읽으면서 바로 써먹는: 어린이 감정표현 [서울 성동]",
+   "reason": "아동·가족(제목)",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "place": "소월아트홀 (성동문화회관)",
+   "age": ""
   },
   {
    "id": "PF294408",
