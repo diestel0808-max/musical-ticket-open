@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:58+09:00",
+ "updatedAt": "2026-12-11T20:36+09:00",
  "ok": true,
  "items": [
   {
@@ -2053,6 +2053,34 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26017502"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307776",
+   "title": "오렌지 스카이",
+   "area": "대학로",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "place": "달밤엔씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307776",
+   "detail": {
+    "age": "10세 이상",
+    "child": "N",
+    "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017543"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/397304"
      }
     ]
    }
