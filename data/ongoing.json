@@ -1,30 +1,7 @@
 {
- "updatedAt": "2026-12-12T23:48+09:00",
+ "updatedAt": "2026-12-13T03:19+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF307590",
-   "title": "이상의 이상",
-   "area": "",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "place": "블라인드아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307590_261126_162006.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307590",
-   "detail": {
-    "age": "8세 이상",
-    "child": "N",
-    "cast": "박해성, 이성연, 손동진, 신경준, 조성인",
-    "runtime": "40분",
-    "links": [
-     {
-      "source": "",
-      "name": "플레이티켓",
-      "url": "http://playticket.co.kr/nav/detail.html?idx=4813"
-     }
-    ]
-   }
-  },
   {
    "id": "PF304889",
    "title": "가장 보편의 환상",
@@ -291,6 +268,29 @@
       "source": "",
       "name": "나눔티켓",
       "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=13818"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF302399",
+   "title": "담배가게 아가씨",
+   "area": "",
+   "start": "2026-12-13",
+   "end": "2026-12-20",
+   "place": "한국콘텐츠진흥원 CKL스테이지",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302399_261002_145907.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302399",
+   "detail": {
+    "age": "만 11세 이상",
+    "child": "N",
+    "cast": "신예준, 박태준, 오승희, 조윤슬, 손슬기, 이한울, 박형준 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26014045"
      }
     ]
    }
@@ -1376,29 +1376,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF302399",
-   "title": "담배가게 아가씨",
-   "area": "",
-   "start": "2026-12-13",
-   "end": "2026-12-20",
-   "place": "한국콘텐츠진흥원 CKL스테이지",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302399_261002_145907.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302399",
-   "detail": {
-    "age": "만 11세 이상",
-    "child": "N",
-    "cast": "신예준, 박태준, 오승희, 조윤슬, 손슬기, 이한울, 박형준 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26014045"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF307553",
    "title": "길동 낭독 쇼케이스",
    "area": "",
@@ -2084,18 +2061,32 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF307975",
+   "title": "새벽의 서곡",
+   "area": "",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "place": "CTS아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307975_261202_112626.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307975",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "",
+      "name": "플레이티켓",
+      "url": "http://playticket.co.kr/nav/detail.html?idx=4825"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
-  {
-   "id": "PF308019",
-   "title": "강동구립 둔촌청소년문화의집 당찬청소년뮤지컬단 창단 공연: 나의 꿈, 우리들의 노래",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "place": "강동아트센터",
-   "age": "만 3세 이상"
-  },
   {
    "id": "PF307713",
    "title": "구둣방 할아버지 [서울 금천]",
@@ -2113,15 +2104,6 @@
    "end": "2026-12-26",
    "place": "용산아트홀",
    "age": "7세 이상"
-  },
-  {
-   "id": "PF306345",
-   "title": "패밀리위크, 카이X송은혜X길병민 뮤지컬 갈라 콘서트",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "place": "은평문화예술회관",
-   "age": ""
   },
   {
    "id": "PF306323",
@@ -2149,15 +2131,6 @@
    "end": "2026-12-27",
    "place": "경복궁아트홀",
    "age": "36개월 이상"
-  },
-  {
-   "id": "PF304842",
-   "title": "쏠티와 함께: 비긴즈",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "place": "CTS아트홀",
-   "age": "만 5세 이상"
   },
   {
    "id": "PF304181",
@@ -2205,15 +2178,6 @@
    "age": "12개월 이상"
   },
   {
-   "id": "PF302211",
-   "title": "호두까기인형 [서울 광진]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "place": "광진어린이공연장",
-   "age": "전체 관람가"
-  },
-  {
    "id": "PF302037",
    "title": "바울: 사랑으로 걷다 [대학로]",
    "reason": "오픈런",
@@ -2256,15 +2220,6 @@
    "start": "2026-12-12",
    "end": "2026-12-13",
    "place": "영등포아트홀",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF300663",
-   "title": "호두까기인형 [서울 서대문]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "place": "서대문문화체육회관",
    "age": "24개월 이상"
   },
   {
@@ -2634,6 +2589,15 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "place": "강동아트센터",
+   "age": ""
+  },
+  {
+   "id": "PF304631",
+   "title": "박소연, 루이스초이 듀오 콘서트 #1 TROST",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "place": "푸르지오아트홀",
    "age": ""
   },
   {
