@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T12:51+09:00",
+ "updatedAt": "2026-12-14T19:00+09:00",
  "ok": true,
  "items": [
   {
@@ -123,64 +123,6 @@
       "source": "",
       "name": "네이버N예약",
       "url": "https://booking.naver.com/booking/12/bizes/1773144"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF300790",
-   "title": "쇼 머스트 고 온 in 대학로",
-   "area": "",
-   "start": "2026-11-06",
-   "end": "2026-12-31",
-   "place": "한성아트홀(구. 인켈아트홀)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF300790_261126_173918.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF300790",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "최대철, 이주훈, 김성훈, 신예준, 손난희, 양나현, 예하나 등",
-    "runtime": "1시간 39분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26013092"
-     },
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/65597"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60112"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1733041"
-     },
-     {
-      "source": "",
-      "name": "대학로티켓닷컴",
-      "url": "http://www.maketicket.co.kr/ticket/GD30989"
-     },
-     {
-      "source": "",
-      "name": "카카오톡예약하기",
-      "url": "https://booking.kakao.com/detail/ticket/731131"
-     },
-     {
-      "source": "",
-      "name": "클립서비스",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79440"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7377"
      }
     ]
    }
@@ -399,6 +341,64 @@
       "source": "ticketlink",
       "name": "티켓링크",
       "url": "https://www.ticketlink.co.kr/product/65969"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF300790",
+   "title": "쇼 머스트 고 온 in 대학로",
+   "area": "",
+   "start": "2026-11-06",
+   "end": "2027-01-17",
+   "place": "한성아트홀(구. 인켈아트홀)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF300790_261214_151357.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF300790",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "최대철, 이주훈, 김성훈, 신예준, 손난희, 양나현, 예하나 등",
+    "runtime": "1시간 39분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26013092"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/65597"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60112"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1733041"
+     },
+     {
+      "source": "",
+      "name": "대학로티켓닷컴",
+      "url": "http://www.maketicket.co.kr/ticket/GD30989"
+     },
+     {
+      "source": "",
+      "name": "카카오톡예약하기",
+      "url": "https://booking.kakao.com/detail/ticket/731131"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79440"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7377"
      }
     ]
    }
@@ -1587,6 +1587,29 @@
    }
   },
   {
+   "id": "PF308860",
+   "title": "웰컴크리스마스",
+   "area": "대학로",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "place": "예그린씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308860",
+   "detail": {
+    "age": "14세 이상",
+    "child": "N",
+    "cast": "이경수, 도은우, 김석주, 김담현",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67542"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF306985",
    "title": "나르치스와 골드문트",
    "area": "",
@@ -1788,6 +1811,29 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26017502"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308878",
+   "title": "굿바이, 네버랜드",
+   "area": "",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "place": "모두예술극장",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308878_261214_134722.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308878",
+   "detail": {
+    "age": "7세 이상",
+    "child": "N",
+    "cast": "이한길, 한소라, 정범진, 채승원, 이영석, 정현수, 안휘목 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "",
+      "name": "모두예술극장",
+      "url": "https://www.moduarttheater.or.kr/product/performance/253054"
      }
     ]
    }
