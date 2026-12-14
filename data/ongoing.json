@@ -1,49 +1,26 @@
 {
- "updatedAt": "2026-12-14T23:04+09:00",
+ "updatedAt": "2026-12-15T04:22+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF307553",
-   "title": "길동 낭독 쇼케이스",
+   "id": "PF306954",
+   "title": "아라비안 나이트",
    "area": "",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "place": "구로아트밸리",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307553_261126_143917.jpeg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307553",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "place": "이화여자대학교 삼성홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306954_261119_125001.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306954",
    "detail": {
-    "age": "만 7세 이상",
+    "age": "만 14세 이상",
     "child": "N",
-    "cast": "조환지, 김민철, 전민지, 최인형, 라준, 박은미, 김승용 등",
-    "runtime": "2시간 40분",
+    "cast": "나현우, 이봄소리, 노윤, 서지영, 이정열, 김대종, 김은찬 등",
+    "runtime": "2시간 30분",
     "links": [
      {
       "source": "ticketlink",
       "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67309"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307443",
-   "title": "마이 블러디 보드카 낭독 공연",
-   "area": "",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "place": "XSCALA(엑스칼라)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307443_261125_135941.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307443",
-   "detail": {
-    "age": "10세 이상",
-    "child": "N",
-    "cast": "홍성원, 홍나현, 황만익, 허순미, 박근식, 이지윤, 임지은 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67231"
+      "url": "https://www.ticketlink.co.kr/product/66887"
      }
     ]
    }
@@ -937,6 +914,44 @@
    }
   },
   {
+   "id": "PF302744",
+   "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
+   "area": "",
+   "start": "2026-12-15",
+   "end": "2027-03-01",
+   "place": "홍익대 대학로 아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302744_261007_145953.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302744",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "손승연, 장보람, 김지우, 배수정, 이보람, 한재아, 김지선 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60484"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1749508"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7571"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF303673",
    "title": "여신님이 보고 계셔",
    "area": "대학로",
@@ -1179,67 +1194,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF302744",
-   "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
-   "area": "",
-   "start": "2026-12-15",
-   "end": "2027-03-01",
-   "place": "홍익대 대학로 아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302744_261007_145953.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302744",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "손승연, 장보람, 김지우, 배수정, 이보람, 한재아, 김지선 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016751"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60484"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1749508"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7571"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306954",
-   "title": "아라비안 나이트",
-   "area": "",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "place": "이화여자대학교 삼성홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306954_261119_125001.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306954",
-   "detail": {
-    "age": "만 14세 이상",
-    "child": "N",
-    "cast": "나현우, 이봄소리, 노윤, 서지영, 이정열, 김대종, 김은찬 등",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66887"
-     }
-    ]
-   }
-  },
   {
    "id": "PF306205",
    "title": "샤이닝",
@@ -1885,6 +1839,29 @@
       "source": "",
       "name": "플레이티켓",
       "url": "http://playticket.co.kr/nav/detail.html?idx=4825"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308666",
+   "title": "범도 쇼케이스",
+   "area": "",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "place": "XSCALA(엑스칼라)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308666_261210_131638.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308666",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "김지훈, 최연동, 강정우, 김단이, 김무현, 이경욱, 이한밀 등",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67568"
      }
     ]
    }
