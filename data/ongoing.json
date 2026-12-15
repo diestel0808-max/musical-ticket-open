@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:39+09:00",
+ "updatedAt": "2026-12-15T15:35+09:00",
  "ok": true,
  "items": [
   {
@@ -1559,6 +1559,29 @@
       "source": "ticketlink",
       "name": "티켓링크",
       "url": "https://www.ticketlink.co.kr/product/67542"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308941",
+   "title": "윈디시티",
+   "area": "",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "place": "윤당아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308941",
+   "detail": {
+    "age": "만 9세 이상",
+    "child": "N",
+    "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017665"
      }
     ]
    }
