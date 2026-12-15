@@ -1,30 +1,7 @@
 {
- "updatedAt": "2026-12-15T19:09+09:00",
+ "updatedAt": "2026-12-16T01:02+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF306954",
-   "title": "아라비안 나이트",
-   "area": "",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "place": "이화여자대학교 삼성홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306954_261119_125001.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306954",
-   "detail": {
-    "age": "만 14세 이상",
-    "child": "N",
-    "cast": "나현우, 이봄소리, 노윤, 서지영, 이정열, 김대종, 김은찬 등",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66887"
-     }
-    ]
-   }
-  },
   {
    "id": "PF285591",
    "title": "저항: 찬송이 된 사람들",
@@ -1013,6 +990,34 @@
    }
   },
   {
+   "id": "PF306205",
+   "title": "샤이닝",
+   "area": "대학로",
+   "start": "2026-12-16",
+   "end": "2027-03-07",
+   "place": "티오엠씨어터(구. 문화공간필링)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306205_261112_111604.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306205",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "최호승, 양지원, 유태율, 이한솔, 김서환, 김경록, 최호승 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66907"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61103"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF304574",
    "title": "인간실격: 사양 편",
    "area": "",
@@ -1127,6 +1132,49 @@
    }
   },
   {
+   "id": "PF304068",
+   "title": "앨런 튜링",
+   "area": "대학로",
+   "start": "2026-12-16",
+   "end": "2027-03-14",
+   "place": "예스24아트원(구.대학로아트원씨어터)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304068_261021_154834.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304068",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "주민진, 박규원, 유승현, 조성윤, 박두호, 조훈, 곽민수",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26014988"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60658"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1759744"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79594"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7609"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF305142",
    "title": "인사이드 더 플레이 : 카지노X",
    "area": "",
@@ -1194,77 +1242,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF306205",
-   "title": "샤이닝",
-   "area": "대학로",
-   "start": "2026-12-16",
-   "end": "2027-03-07",
-   "place": "티오엠씨어터(구. 문화공간필링)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306205_261112_111604.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306205",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "최호승, 양지원, 유태율, 이한솔, 김서환, 김경록, 최호승 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66907"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61103"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF304068",
-   "title": "앨런 튜링",
-   "area": "대학로",
-   "start": "2026-12-16",
-   "end": "2027-03-14",
-   "place": "예스24아트원(구.대학로아트원씨어터)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF304068_261021_154834.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304068",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "주민진, 박규원, 유승현, 조성윤, 박두호, 조훈, 곽민수",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26014988"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60658"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1759744"
-     },
-     {
-      "source": "",
-      "name": "클립서비스",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79594"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7609"
-     }
-    ]
-   }
-  },
   {
    "id": "PF308301",
    "title": "뮤지컬 리딩 쇼케이스, 향란",
@@ -1888,6 +1865,52 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF306714",
+   "title": "너 하나만 보여",
+   "area": "",
+   "start": "2026-12-30",
+   "end": "2027-01-10",
+   "place": "R&J씨어터(구. 연진아트홀)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306714_261117_141626.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306714",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "신경준, 김경욱, 이경민, 박서빈, 최영현, 박성준, 배문현 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016503"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307792",
+   "title": "소현, 새벽을 연 자",
+   "area": "",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "place": "백암아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307792",
+   "detail": {
+    "age": "8세 이상",
+    "child": "N",
+    "cast": "박주혁, 최영우, 전민지, 전하영, 김수빈, 박건우, 박범 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017095"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -2261,6 +2284,15 @@
    "age": ""
   },
   {
+   "id": "PF307325",
+   "title": "드리머스",
+   "reason": "아동(관람연령)",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "place": "세종문화회관",
+   "age": "12개월 이상"
+  },
+  {
    "id": "PF305936",
    "title": "뮤지컬배우 정다예 10주년 콘서트: 다 예쁜, 다예 뿐!",
    "reason": "콘서트 등 뮤지컬 아님",
@@ -2268,6 +2300,15 @@
    "end": "2026-12-19",
    "place": "브이씨어터",
    "age": ""
+  },
+  {
+   "id": "PF305916",
+   "title": "오즈의 마법사 [서울 양천]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-30",
+   "end": "2027-01-31",
+   "place": "한국방송회관 코바코홀 (구. 브로드홀)",
+   "age": "전체 관람가"
   },
   {
    "id": "PF305862",
