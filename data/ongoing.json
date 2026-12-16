@@ -1,7 +1,30 @@
 {
- "updatedAt": "2026-12-16T23:27+09:00",
+ "updatedAt": "2026-12-17T02:14+09:00",
  "ok": true,
  "items": [
+  {
+   "id": "PF308301",
+   "title": "뮤지컬 리딩 쇼케이스, 향란",
+   "area": "",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "place": "XSCALA(엑스칼라)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308301",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "이효은, 정동화, 홍주찬, 안세하, 박상준, 김한빈, 신진경 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67486"
+     }
+    ]
+   }
+  },
   {
    "id": "PF285591",
    "title": "저항: 찬송이 된 사람들",
@@ -77,6 +100,44 @@
       "source": "",
       "name": "네이버N예약",
       "url": "https://booking.naver.com/booking/12/bizes/1773144"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307103",
+   "title": "비도크",
+   "area": "대학로",
+   "start": "2026-12-17",
+   "end": "2026-12-27",
+   "place": "공간아울",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307103_261120_142735.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307103",
+   "detail": {
+    "age": "10세 이상",
+    "child": "N",
+    "cast": "손슬기, 석우성, 김늘봄, 김성민",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016739"
+     },
+     {
+      "source": "",
+      "name": "나눔티켓",
+      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14228"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1780428"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7584"
      }
     ]
    }
@@ -186,6 +247,29 @@
       "source": "",
       "name": "신시컴퍼니",
       "url": "http://www.iseensee.com/Home/Perf/MakingDetail.aspx?IdPerf=1223"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306608",
+   "title": "킬링 맥벌스",
+   "area": "대학로",
+   "start": "2026-12-17",
+   "end": "2027-01-03",
+   "place": "소극장 공유",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306608_261116_170819.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306608",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "이여진, 유호인, 전종혁, 남도윤, 오혜민, 김여름, 임종우 등",
+    "runtime": "1시간",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016385"
      }
     ]
    }
@@ -1243,90 +1327,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF308301",
-   "title": "뮤지컬 리딩 쇼케이스, 향란",
-   "area": "",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "place": "XSCALA(엑스칼라)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308301",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "이효은, 정동화, 홍주찬, 안세하, 박상준, 김한빈, 신진경 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67486"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307103",
-   "title": "비도크",
-   "area": "대학로",
-   "start": "2026-12-17",
-   "end": "2026-12-27",
-   "place": "공간아울",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307103_261120_142735.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307103",
-   "detail": {
-    "age": "10세 이상",
-    "child": "N",
-    "cast": "손슬기, 석우성, 김늘봄, 김성민",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016739"
-     },
-     {
-      "source": "",
-      "name": "나눔티켓",
-      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14228"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1780428"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7584"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306608",
-   "title": "킬링 맥벌스",
-   "area": "대학로",
-   "start": "2026-12-17",
-   "end": "2027-01-03",
-   "place": "소극장 공유",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306608_261116_170819.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306608",
-   "detail": {
-    "age": "만 12세 이상",
-    "child": "N",
-    "cast": "이여진, 유호인, 전종혁, 남도윤, 오혜민, 김여름, 임종우 등",
-    "runtime": "1시간",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016385"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF308520",
    "title": "녹녹 (KNOCK KNOCK)",
    "area": "",
@@ -1911,9 +1911,41 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF306459",
+   "title": "다이스 낭독공연",
+   "area": "",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "place": "KT&G 상상마당 대치아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306459",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016063"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
+  {
+   "id": "PF308193",
+   "title": "소리가 사라졌다 [대학로]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-17",
+   "end": "2026-12-20",
+   "place": "대학로 이음센터(한국장애인문화예술원)",
+   "age": "만 5세 이상"
+  },
   {
    "id": "PF307713",
    "title": "구둣방 할아버지 [서울 금천]",
@@ -2264,15 +2296,6 @@
    "end": "2026-12-18",
    "place": "서초문화예술회관(구. 서초구민회관)",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF308193",
-   "title": "소리가 사라졌다 [대학로]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "place": "대학로 이음센터(한국장애인문화예술원)",
-   "age": "만 5세 이상"
   },
   {
    "id": "PF307401",
