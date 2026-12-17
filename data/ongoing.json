@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T06:12+09:00",
- "ok": false,
+ "updatedAt": "2026-12-17T14:52+09:00",
+ "ok": true,
  "items": [
   {
    "id": "PF308301",
@@ -2504,6 +2504,5 @@
    "place": "소월아트홀 (성동문화회관)",
    "age": ""
   }
- ],
- "error": "HTTP Error 400: Bad Request"
+ ]
 }
