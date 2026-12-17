@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-17T22:01+09:00",
+ "updatedAt": "2026-12-18T00:48+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF308301",
-   "title": "뮤지컬 리딩 쇼케이스, 향란",
+   "id": "PF308520",
+   "title": "녹녹 (KNOCK KNOCK)",
    "area": "",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "place": "XSCALA(엑스칼라)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308301",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "place": "서울대학교",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308520",
    "detail": {
-    "age": "12세 이상",
+    "age": "만 8세 이상",
     "child": "N",
-    "cast": "이효은, 정동화, 홍주찬, 안세하, 박상준, 김한빈, 신진경 등",
-    "runtime": "1시간 30분",
+    "cast": "박세은, 김시안, 박소민, 김한휘",
+    "runtime": "1시간 20분",
     "links": [
      {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67486"
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/5/bizes/1791541"
      }
     ]
    }
@@ -1327,29 +1327,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF308520",
-   "title": "녹녹 (KNOCK KNOCK)",
-   "area": "",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "place": "서울대학교",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308520",
-   "detail": {
-    "age": "만 8세 이상",
-    "child": "N",
-    "cast": "박세은, 김시안, 박소민, 김한휘",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/5/bizes/1791541"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF306492",
    "title": "도둑맞은 책",
    "area": "대학로",
@@ -1938,6 +1915,15 @@
  ],
  "excluded": [
   {
+   "id": "PF308325",
+   "title": "서리풀악동문화공연, 산타와 루돌프 (12월)",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "place": "서초문화예술회관(구. 서초구민회관)",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF308193",
    "title": "소리가 사라졌다 [대학로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1954,6 +1940,15 @@
    "end": "2027-01-17",
    "place": "레미어린이극장 [금천]",
    "age": "전체 관람가"
+  },
+  {
+   "id": "PF307353",
+   "title": "XIA Musical Concert with Orchestra Vol.9",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "place": "올림픽공원",
+   "age": ""
   },
   {
    "id": "PF306433",
@@ -1992,6 +1987,24 @@
    "age": "36개월 이상"
   },
   {
+   "id": "PF304758",
+   "title": "집들이 콘서트 #49. 어쩌다 요지경",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "place": "강동아트센터",
+   "age": ""
+  },
+  {
+   "id": "PF304711",
+   "title": "뮤지컬배우 박경호X이세헌 콘서트: H.WINTER",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "place": "구름아래소극장",
+   "age": ""
+  },
+  {
    "id": "PF304181",
    "title": "국립정동극장 예술단, 아리랑",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2008,6 +2021,15 @@
    "end": "2027-03-28",
    "place": "영등포 타임스퀘어",
    "age": ""
+  },
+  {
+   "id": "PF303978",
+   "title": "산타와 빈양말 [서울 광진]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-18",
+   "end": "2026-12-31",
+   "place": "나루아트센터",
+   "age": "24개월 이상"
   },
   {
    "id": "PF303587",
@@ -2289,15 +2311,6 @@
    "age": ""
   },
   {
-   "id": "PF308325",
-   "title": "서리풀악동문화공연, 산타와 루돌프 (12월)",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "place": "서초문화예술회관(구. 서초구민회관)",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF307401",
    "title": "호두까기인형 [서울 노원]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2305,15 +2318,6 @@
    "end": "2026-12-26",
    "place": "노원구민의전당(구. 노원구민회관)",
    "age": "20개월 이상"
-  },
-  {
-   "id": "PF307353",
-   "title": "XIA Musical Concert with Orchestra Vol.9",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "올림픽공원",
-   "age": ""
   },
   {
    "id": "PF307325",
@@ -2397,15 +2401,6 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF304758",
-   "title": "집들이 콘서트 #49. 어쩌다 요지경",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "place": "강동아트센터",
-   "age": ""
-  },
-  {
    "id": "PF304755",
    "title": "집들이 콘서트 #50. 혜성특급: 하이퀄리티 익스프레스",
    "reason": "콘서트 등 뮤지컬 아님",
@@ -2422,15 +2417,6 @@
    "end": "2027-01-31",
    "place": "롯데월드",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF304711",
-   "title": "뮤지컬배우 박경호X이세헌 콘서트: H.WINTER",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "place": "구름아래소극장",
-   "age": ""
   },
   {
    "id": "PF304687",
@@ -2457,15 +2443,6 @@
    "start": "2026-12-25",
    "end": "2026-12-26",
    "place": "꿈의숲아트센터",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF303978",
-   "title": "산타와 빈양말 [서울 광진]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-18",
-   "end": "2026-12-31",
-   "place": "나루아트센터",
    "age": "24개월 이상"
   },
   {
