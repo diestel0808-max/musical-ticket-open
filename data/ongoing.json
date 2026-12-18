@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:22+09:00",
+ "updatedAt": "2026-12-18T18:39+09:00",
  "ok": true,
  "items": [
   {
@@ -1793,6 +1793,29 @@
       "source": "",
       "name": "네이버N예약",
       "url": "https://booking.naver.com/booking/12/bizes/397304"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF309230",
+   "title": "필로우맨",
+   "area": "",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "place": "남산예술센터 드라마센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309230",
+   "detail": {
+    "age": "15세 이상",
+    "child": "N",
+    "cast": "박정윤, 김예린, 이세중, 손승우, 최하영, 남다현, 신현우",
+    "runtime": "2시간 45분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67561"
      }
     ]
    }
