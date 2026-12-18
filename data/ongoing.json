@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-18T21:43+09:00",
+ "updatedAt": "2026-12-19T00:44+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF308520",
-   "title": "녹녹 (KNOCK KNOCK)",
+   "id": "PF308371",
+   "title": "서초 송년음악회: 크리스마스 in 서초",
    "area": "",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "place": "서울대학교",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308520",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "place": "서초문화예술회관(구. 서초구민회관)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308371",
    "detail": {
-    "age": "만 8세 이상",
+    "age": "전체 관람가",
     "child": "N",
-    "cast": "박세은, 김시안, 박소민, 김한휘",
-    "runtime": "1시간 20분",
+    "cast": "마이클 리, 백형훈, 임정모, 윤형렬, 박혜민 등",
+    "runtime": "1시간 50분",
     "links": [
      {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/5/bizes/1791541"
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61456"
      }
     ]
    }
@@ -72,6 +72,29 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26014045"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308575",
+   "title": "동망: 낙타산의 가을",
+   "area": "대학로",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "place": "더 씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308575",
+   "detail": {
+    "age": "만 6세 이상",
+    "child": "N",
+    "cast": "김창완, 김승현, 문시연, 석우성, 이채연, 이예소, 이정훈 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017483"
      }
     ]
    }
@@ -138,6 +161,29 @@
       "source": "",
       "name": "타임티켓",
       "url": "https://timeticket.co.kr/product/7584"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307109",
+   "title": "카라마조프 패러다임",
+   "area": "",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "place": "소극장 플랫폼74",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307109_261120_144613.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307109",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "이소혜, 김예린, 강한결, 이나래, 김유영, 신하늘",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26016391"
      }
     ]
    }
@@ -795,6 +841,39 @@
    }
   },
   {
+   "id": "PF306492",
+   "title": "도둑맞은 책",
+   "area": "대학로",
+   "start": "2026-12-19",
+   "end": "2027-02-28",
+   "place": "세우아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306492_261116_132318.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306492",
+   "detail": {
+    "age": "만 15세 이상",
+    "child": "N",
+    "cast": "임강성, 이창용, 이형훈, 백인태, 이휘종, 최민우, 안다니엘 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66700"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1779293"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79588"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF305507",
    "title": "아가사 AGATHA",
    "area": "대학로",
@@ -1259,6 +1338,44 @@
    }
   },
   {
+   "id": "PF306851",
+   "title": "하트셉수트",
+   "area": "",
+   "start": "2026-12-19",
+   "end": "2027-03-21",
+   "place": "예스24아트원(구.대학로아트원씨어터)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306851_261118_152353.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306851",
+   "detail": {
+    "age": "14세 이상",
+    "child": "N",
+    "cast": "신의정, 최수진, 전성민, 오지민, 이효은, 정지은, 박소현 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67091"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61187"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1781153"
+     },
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7619"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF305142",
    "title": "인사이드 더 플레이 : 카지노X",
    "area": "",
@@ -1326,146 +1443,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF306492",
-   "title": "도둑맞은 책",
-   "area": "대학로",
-   "start": "2026-12-19",
-   "end": "2027-02-28",
-   "place": "세우아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306492_261116_132318.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306492",
-   "detail": {
-    "age": "만 15세 이상",
-    "child": "N",
-    "cast": "임강성, 이창용, 이형훈, 백인태, 이휘종, 최민우, 안다니엘 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66700"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1779293"
-     },
-     {
-      "source": "",
-      "name": "클립서비스",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79588"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308575",
-   "title": "동망: 낙타산의 가을",
-   "area": "대학로",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "place": "더 씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308575",
-   "detail": {
-    "age": "만 6세 이상",
-    "child": "N",
-    "cast": "김창완, 김승현, 문시연, 석우성, 이채연, 이예소, 이정훈 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017483"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308371",
-   "title": "서초 송년음악회: 크리스마스 in 서초",
-   "area": "",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "서초문화예술회관(구. 서초구민회관)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308371",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "마이클 리, 백형훈, 임정모, 윤형렬, 박혜민 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61456"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307109",
-   "title": "카라마조프 패러다임",
-   "area": "",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "place": "소극장 플랫폼74",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307109_261120_144613.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307109",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "이소혜, 김예린, 강한결, 이나래, 김유영, 신하늘",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016391"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306851",
-   "title": "하트셉수트",
-   "area": "",
-   "start": "2026-12-19",
-   "end": "2027-03-21",
-   "place": "예스24아트원(구.대학로아트원씨어터)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306851_261118_152353.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306851",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "신의정, 최수진, 전성민, 오지민, 이효은, 정지은, 박소현 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67091"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61187"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1781153"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7619"
-     }
-    ]
-   }
-  },
   {
    "id": "PF307133",
    "title": "비트드라마, 블랙홀 (BLACK HOLE)",
@@ -1938,15 +1915,6 @@
  ],
  "excluded": [
   {
-   "id": "PF308325",
-   "title": "서리풀악동문화공연, 산타와 루돌프 (12월)",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "place": "서초문화예술회관(구. 서초구민회관)",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF308193",
    "title": "소리가 사라졌다 [대학로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1992,6 +1960,15 @@
    "age": ""
   },
   {
+   "id": "PF305936",
+   "title": "뮤지컬배우 정다예 10주년 콘서트: 다 예쁜, 다예 뿐!",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "place": "브이씨어터",
+   "age": ""
+  },
+  {
    "id": "PF305853",
    "title": "호두까기인형 [서울 종로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2010,11 +1987,11 @@
    "age": "36개월 이상"
   },
   {
-   "id": "PF304758",
-   "title": "집들이 콘서트 #49. 어쩌다 요지경",
+   "id": "PF304755",
+   "title": "집들이 콘서트 #50. 혜성특급: 하이퀄리티 익스프레스",
    "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
    "place": "강동아트센터",
    "age": ""
   },
@@ -2055,6 +2032,15 @@
    "age": "24개월 이상"
   },
   {
+   "id": "PF303964",
+   "title": "산타와 루돌프 [서울 구로]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "place": "구로구민회관",
+   "age": "전체 관람가"
+  },
+  {
    "id": "PF303587",
    "title": "호두까기 인형: 더 비기닝",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2089,6 +2075,15 @@
    "end": "2027-01-02",
    "place": "뮤지컬펍 커튼콜",
    "age": ""
+  },
+  {
+   "id": "PF301745",
+   "title": "루돌프의 크리스마스선물 [서울 성동]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "place": "성수아트홀(성수문화복지회관)",
+   "age": "24개월 이상"
   },
   {
    "id": "PF301113",
@@ -2352,15 +2347,6 @@
    "age": "12개월 이상"
   },
   {
-   "id": "PF305936",
-   "title": "뮤지컬배우 정다예 10주년 콘서트: 다 예쁜, 다예 뿐!",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "브이씨어터",
-   "age": ""
-  },
-  {
    "id": "PF305916",
    "title": "오즈의 마법사 [서울 양천]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2376,6 +2362,15 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "place": "롯데백화점 [영등포]",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF305700",
+   "title": "폭풍우 치는 밤에",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-02",
+   "end": "2027-07-03",
+   "place": "올림픽공원",
    "age": "24개월 이상"
   },
   {
@@ -2424,15 +2419,6 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF304755",
-   "title": "집들이 콘서트 #50. 혜성특급: 하이퀄리티 익스프레스",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "강동아트센터",
-   "age": ""
-  },
-  {
    "id": "PF304747",
    "title": "콩쥐팥쥐 [서울 송파]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2460,6 +2446,15 @@
    "age": ""
   },
   {
+   "id": "PF304555",
+   "title": "건전지 엄마 [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-02",
+   "end": "2027-02-28",
+   "place": "이화여자대학교 영산극장",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF304280",
    "title": "루돌프와 산타할아버지 [서울 강북]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2469,30 +2464,12 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF303964",
-   "title": "산타와 루돌프 [서울 구로]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "구로구민회관",
-   "age": "전체 관람가"
-  },
-  {
    "id": "PF302607",
    "title": "산타와 루돌프 [서울]",
    "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2026-12-25",
    "end": "2026-12-27",
    "place": "예림당아트홀",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF301745",
-   "title": "루돌프의 크리스마스선물 [서울 성동]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "place": "성수아트홀(성수문화복지회관)",
    "age": "24개월 이상"
   },
   {
