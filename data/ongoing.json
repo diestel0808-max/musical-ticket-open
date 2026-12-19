@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-19T23:58+09:00",
+ "updatedAt": "2026-12-20T02:10+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF308371",
-   "title": "서초 송년음악회: 크리스마스 in 서초",
-   "area": "",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "서초문화예술회관(구. 서초구민회관)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308371",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "마이클 리, 백형훈, 임정모, 윤형렬, 박혜민 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61456"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF285591",
-   "title": "저항: 찬송이 된 사람들",
-   "area": "",
-   "start": "2026-04-10",
-   "end": "2026-12-19",
-   "place": "광야아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF285591_260403_162724.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF285591",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "홍금단, 이재경, 박효정, 최예림, 이하은, 김소리, 장선아 등",
-    "runtime": "1시간 55분",
-    "links": [
-     {
-      "source": "",
-      "name": "광야아트센터",
-      "url": "http://stgwangya.moonhwain.kr/rsvc/rsv_pm.html?b_id=stgwangya&p_idx=1065"
-     },
-     {
-      "source": "",
-      "name": "나눔티켓",
-      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=13818"
-     }
-    ]
-   }
-  },
   {
    "id": "PF302399",
    "title": "담배가게 아가씨",
@@ -1960,13 +1909,13 @@
    "age": ""
   },
   {
-   "id": "PF305936",
-   "title": "뮤지컬배우 정다예 10주년 콘서트: 다 예쁜, 다예 뿐!",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "브이씨어터",
-   "age": ""
+   "id": "PF305862",
+   "title": "산타클로스와 브레멘 음악대 [서울 영등포]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "place": "롯데백화점 [영등포]",
+   "age": "24개월 이상"
   },
   {
    "id": "PF305853",
@@ -1987,21 +1936,12 @@
    "age": "36개월 이상"
   },
   {
-   "id": "PF304755",
-   "title": "집들이 콘서트 #50. 혜성특급: 하이퀄리티 익스프레스",
+   "id": "PF304687",
+   "title": "집들이 콘서트 #51 in GAC. 삼타클로스",
    "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
    "place": "강동아트센터",
-   "age": ""
-  },
-  {
-   "id": "PF304711",
-   "title": "뮤지컬배우 박경호X이세헌 콘서트: H.WINTER",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "place": "구름아래소극장",
    "age": ""
   },
   {
@@ -2030,15 +1970,6 @@
    "end": "2026-12-31",
    "place": "나루아트센터",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF303964",
-   "title": "산타와 루돌프 [서울 구로]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "place": "구로구민회관",
-   "age": "전체 관람가"
   },
   {
    "id": "PF303587",
@@ -2079,11 +2010,11 @@
   {
    "id": "PF301745",
    "title": "루돌프의 크리스마스선물 [서울 성동]",
-   "reason": "아동(KOPIS 아동공연 표시)",
+   "reason": "상세 조회 실패(다음 수집 때 다시 확인)",
    "start": "2026-12-19",
    "end": "2026-12-20",
    "place": "성수아트홀(성수문화복지회관)",
-   "age": "24개월 이상"
+   "age": ""
   },
   {
    "id": "PF301113",
@@ -2356,15 +2287,6 @@
    "age": "전체 관람가"
   },
   {
-   "id": "PF305862",
-   "title": "산타클로스와 브레멘 음악대 [서울 영등포]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "place": "롯데백화점 [영등포]",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF305700",
    "title": "폭풍우 치는 밤에",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2426,15 +2348,6 @@
    "end": "2027-01-31",
    "place": "롯데월드",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF304687",
-   "title": "집들이 콘서트 #51 in GAC. 삼타클로스",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "place": "강동아트센터",
-   "age": ""
   },
   {
    "id": "PF304631",
