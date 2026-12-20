@@ -1,77 +1,26 @@
 {
- "updatedAt": "2026-12-20T21:13+09:00",
+ "updatedAt": "2026-12-21T00:14+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF302399",
-   "title": "담배가게 아가씨",
-   "area": "",
-   "start": "2026-12-13",
-   "end": "2026-12-20",
-   "place": "한국콘텐츠진흥원 CKL스테이지",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302399_261002_145907.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302399",
-   "detail": {
-    "age": "만 11세 이상",
-    "child": "N",
-    "cast": "신예준, 박태준, 오승희, 조윤슬, 손슬기, 이한울, 박형준 등",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26014045"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308575",
-   "title": "동망: 낙타산의 가을",
+   "id": "PF308860",
+   "title": "웰컴크리스마스",
    "area": "대학로",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "place": "더 씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308575",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "place": "예그린씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308860",
    "detail": {
-    "age": "만 6세 이상",
+    "age": "14세 이상",
     "child": "N",
-    "cast": "김창완, 김승현, 문시연, 석우성, 이채연, 이예소, 이정훈 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017483"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF305676",
-   "title": "우주보다 멀고 빛보다 가까운",
-   "area": "대학로",
-   "start": "2026-12-04",
-   "end": "2026-12-20",
-   "place": "연우소극장",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305676_261106_132405.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305676",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "윤석원",
-    "runtime": "1시간 15분",
+    "cast": "이경수, 도은우, 김석주, 김담현",
+    "runtime": "1시간 40분",
     "links": [
      {
       "source": "ticketlink",
       "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66775"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1773144"
+      "url": "https://www.ticketlink.co.kr/product/67542"
      }
     ]
    }
@@ -133,6 +82,57 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26016391"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308941",
+   "title": "윈디시티",
+   "area": "",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "place": "윤당아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308941",
+   "detail": {
+    "age": "만 9세 이상",
+    "child": "N",
+    "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017665"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307133",
+   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
+   "area": "",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "place": "소극장 성북오름",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307133",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26015888"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1769603"
      }
     ]
    }
@@ -1393,80 +1393,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF307133",
-   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
-   "area": "",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "place": "소극장 성북오름",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307133",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015888"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1769603"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308860",
-   "title": "웰컴크리스마스",
-   "area": "대학로",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "place": "예그린씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308860",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "이경수, 도은우, 김석주, 김담현",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67542"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308941",
-   "title": "윈디시티",
-   "area": "",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "place": "윤당아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308941",
-   "detail": {
-    "age": "만 9세 이상",
-    "child": "N",
-    "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017665"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF306985",
    "title": "나르치스와 골드문트",
    "area": "",
@@ -1864,15 +1790,6 @@
  ],
  "excluded": [
   {
-   "id": "PF308193",
-   "title": "소리가 사라졌다 [대학로]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "place": "대학로 이음센터(한국장애인문화예술원)",
-   "age": "만 5세 이상"
-  },
-  {
    "id": "PF307713",
    "title": "구둣방 할아버지 [서울 금천]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1880,15 +1797,6 @@
    "end": "2027-01-17",
    "place": "레미어린이극장 [금천]",
    "age": "전체 관람가"
-  },
-  {
-   "id": "PF307353",
-   "title": "XIA Musical Concert with Orchestra Vol.9",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "올림픽공원",
-   "age": ""
   },
   {
    "id": "PF306433",
@@ -1909,15 +1817,6 @@
    "age": ""
   },
   {
-   "id": "PF305862",
-   "title": "산타클로스와 브레멘 음악대 [서울 영등포]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "place": "롯데백화점 [영등포]",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF305853",
    "title": "호두까기인형 [서울 종로]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1934,15 +1833,6 @@
    "end": "2026-12-27",
    "place": "경복궁아트홀",
    "age": "36개월 이상"
-  },
-  {
-   "id": "PF304687",
-   "title": "집들이 콘서트 #51 in GAC. 삼타클로스",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "place": "강동아트센터",
-   "age": ""
   },
   {
    "id": "PF304181",
@@ -2006,15 +1896,6 @@
    "end": "2027-01-02",
    "place": "뮤지컬펍 커튼콜",
    "age": ""
-  },
-  {
-   "id": "PF301745",
-   "title": "루돌프의 크리스마스선물 [서울 성동]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "place": "성수아트홀(성수문화복지회관)",
-   "age": "24개월 이상"
   },
   {
    "id": "PF301113",
