@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:40+09:00",
+ "updatedAt": "2026-12-21T19:39+09:00",
  "ok": true,
  "items": [
   {
@@ -1786,6 +1786,29 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF309301",
+   "title": "실비아, 살다",
+   "area": "",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "place": "예림당아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309301_261221_111435.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309301",
+   "detail": {
+    "age": "14세 이상",
+    "child": "N",
+    "cast": "주예리, 한유란, 김성현, 김나연, 김새하, 김수정, 서요한 등",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67733"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -2028,7 +2051,7 @@
    "title": "알사탕",
    "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2025-03-29",
-   "end": "2027-01-03",
+   "end": "2027-03-01",
    "place": "더 서울라이티움 (갤러리아포레)",
    "age": "12개월 이상"
   },
