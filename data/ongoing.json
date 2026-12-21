@@ -1,30 +1,7 @@
 {
- "updatedAt": "2026-12-21T19:39+09:00",
+ "updatedAt": "2026-12-22T00:17+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF308860",
-   "title": "웰컴크리스마스",
-   "area": "대학로",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "place": "예그린씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308860",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "이경수, 도은우, 김석주, 김담현",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67542"
-     }
-    ]
-   }
-  },
   {
    "id": "PF307103",
    "title": "비도크",
@@ -374,6 +351,29 @@
       "source": "ticketlink",
       "name": "티켓링크",
       "url": "https://www.ticketlink.co.kr/product/65969"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF306722",
+   "title": "선교사들",
+   "area": "대학로",
+   "start": "2026-12-22",
+   "end": "2027-01-17",
+   "place": "소극장 창덕궁",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306722_261117_144154.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306722",
+   "detail": {
+    "age": "만 8세 이상",
+    "child": "N",
+    "cast": "이인철, 송하루, 김다니엘, 조예나",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1773608"
      }
     ]
    }
@@ -884,6 +884,49 @@
    }
   },
   {
+   "id": "PF302842",
+   "title": "오페라의 유령 40주년 스페셜 시즌",
+   "area": "",
+   "start": "2026-12-22",
+   "end": "2027-02-28",
+   "place": "블루스퀘어",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302842_261008_143949.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302842",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "최재림, 전동석, 박강현, 이해원, 최선호, 송원근, 김성식 등",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26013995"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66647"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/60521"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1758018"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF304963",
    "title": "윌리엄과 윌리엄의 윌리엄들",
    "area": "",
@@ -1163,6 +1206,39 @@
    }
   },
   {
+   "id": "PF306985",
+   "title": "나르치스와 골드문트",
+   "area": "",
+   "start": "2026-12-22",
+   "end": "2027-03-14",
+   "place": "예스24 스테이지(구. DCF대명문화공장)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306985_261119_142956.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306985",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "박유덕, 유승현, 최호승, 안재영, 문성일, 임별, 강찬 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67129"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61212"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1782210"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF302516",
    "title": "레베카",
    "area": "서울",
@@ -1392,105 +1468,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF306985",
-   "title": "나르치스와 골드문트",
-   "area": "",
-   "start": "2026-12-22",
-   "end": "2027-03-14",
-   "place": "예스24 스테이지(구. DCF대명문화공장)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306985_261119_142956.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306985",
-   "detail": {
-    "age": "만 12세 이상",
-    "child": "N",
-    "cast": "박유덕, 유승현, 최호승, 안재영, 문성일, 임별, 강찬 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67129"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61212"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1782210"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306722",
-   "title": "선교사들",
-   "area": "대학로",
-   "start": "2026-12-22",
-   "end": "2027-01-17",
-   "place": "소극장 창덕궁",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306722_261117_144154.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306722",
-   "detail": {
-    "age": "만 8세 이상",
-    "child": "N",
-    "cast": "이인철, 송하루, 김다니엘, 조예나",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1773608"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF302842",
-   "title": "오페라의 유령 40주년 스페셜 시즌",
-   "area": "",
-   "start": "2026-12-22",
-   "end": "2027-02-28",
-   "place": "블루스퀘어",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF302842_261008_143949.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302842",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "최재림, 전동석, 박강현, 이해원, 최선호, 송원근, 김성식 등",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26013995"
-     },
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66647"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60521"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1758018"
-     },
-     {
-      "source": "",
-      "name": "클립서비스",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473"
-     }
-    ]
-   }
-  },
   {
    "id": "PF308063",
    "title": "CHRISTMAS EVE EVE",
@@ -1806,6 +1783,29 @@
       "source": "ticketlink",
       "name": "티켓링크",
       "url": "https://www.ticketlink.co.kr/product/67733"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308222",
+   "title": "어느 겨울의 광장",
+   "area": "대학로",
+   "start": "2027-01-05",
+   "end": "2027-01-10",
+   "place": "열린극장",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308222_261204_140951.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308222",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "은유리, 이다윗, 김혜인, 심재민, 박희석, 조승한",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017062"
      }
     ]
    }
@@ -2288,6 +2288,15 @@
    "end": "2026-12-27",
    "place": "예림당아트홀",
    "age": "24개월 이상"
+  },
+  {
+   "id": "PF301398",
+   "title": "도깨비 호랑이",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-05",
+   "end": "2027-02-27",
+   "place": "송파어린이문화회관",
+   "age": "30개월 이상"
   },
   {
    "id": "PF300101",
