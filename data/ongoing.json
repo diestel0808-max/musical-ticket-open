@@ -1,7 +1,53 @@
 {
- "updatedAt": "2026-12-22T22:59+09:00",
+ "updatedAt": "2026-12-23T01:43+09:00",
  "ok": true,
  "items": [
+  {
+   "id": "PF308063",
+   "title": "CHRISTMAS EVE EVE",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "place": "거암아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308063_261203_102003.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308063",
+   "detail": {
+    "age": "만 7세 이상",
+    "child": "N",
+    "cast": "이응광, 존 아이젠, 다움, 이소영",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67467"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308540",
+   "title": "현혹 낭독공연",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "place": "성수아트홀(성수문화복지회관)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308540_261209_105711.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308540",
+   "detail": {
+    "age": "8세 이상",
+    "child": "N",
+    "cast": "차윤해, 이지연, 박민성, 홍륜희, 이종영, 김종현, 조현수 등",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017502"
+     }
+    ]
+   }
+  },
   {
    "id": "PF307103",
    "title": "비도크",
@@ -1046,6 +1092,34 @@
    }
   },
   {
+   "id": "PF306847",
+   "title": "리플리",
+   "area": "",
+   "start": "2026-12-23",
+   "end": "2027-03-01",
+   "place": "홍익대 대학로 아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306847_261118_151024.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306847",
+   "detail": {
+    "age": "15세 이상",
+    "child": "N",
+    "cast": "현석준, 안지환, 이준형, 한상훈, 황휘순, 김수호",
+    "runtime": "1시간 40분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67069"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1781394"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF302744",
    "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
    "area": "",
@@ -1363,6 +1437,39 @@
    }
   },
   {
+   "id": "PF305999",
+   "title": "얼음나무 숲",
+   "area": "대학로",
+   "start": "2026-12-23",
+   "end": "2027-03-14",
+   "place": "동덕여대공연예술센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305999_261110_150237.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305999",
+   "detail": {
+    "age": "만 13세 이상",
+    "child": "N",
+    "cast": "김종구, 기세중, 홍승안, 정민, 박선영, 박정혁, 노희찬 등",
+    "runtime": "1시간 50분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66844"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61028"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1775235"
+     }
+    ]
+   }
+  },
+  {
    "id": "PF306851",
    "title": "하트셉수트",
    "area": "",
@@ -1468,113 +1575,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF308063",
-   "title": "CHRISTMAS EVE EVE",
-   "area": "",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "place": "거암아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308063_261203_102003.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308063",
-   "detail": {
-    "age": "만 7세 이상",
-    "child": "N",
-    "cast": "이응광, 존 아이젠, 다움, 이소영",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67467"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF306847",
-   "title": "리플리",
-   "area": "",
-   "start": "2026-12-23",
-   "end": "2027-03-01",
-   "place": "홍익대 대학로 아트센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306847_261118_151024.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306847",
-   "detail": {
-    "age": "15세 이상",
-    "child": "N",
-    "cast": "현석준, 안지환, 이준형, 한상훈, 황휘순, 김수호",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67069"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1781394"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF305999",
-   "title": "얼음나무 숲",
-   "area": "대학로",
-   "start": "2026-12-23",
-   "end": "2027-03-14",
-   "place": "동덕여대공연예술센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF305999_261110_150237.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305999",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "김종구, 기세중, 홍승안, 정민, 박선영, 박정혁, 노희찬 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66844"
-     },
-     {
-      "source": "yes24",
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61028"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1775235"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308540",
-   "title": "현혹 낭독공연",
-   "area": "",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "place": "성수아트홀(성수문화복지회관)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308540_261209_105711.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308540",
-   "detail": {
-    "age": "8세 이상",
-    "child": "N",
-    "cast": "차윤해, 이지연, 박민성, 홍륜희, 이종영, 김종현, 조현수 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017502"
-     }
-    ]
-   }
-  },
   {
    "id": "PF308878",
    "title": "굿바이, 네버랜드",
@@ -2164,6 +2164,15 @@
    "age": ""
   },
   {
+   "id": "PF307900",
+   "title": "나는 반딧불 [서울 강북]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-06",
+   "end": "2027-02-09",
+   "place": "꿈의숲아트센터",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF307401",
    "title": "호두까기인형 [서울 노원]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2288,6 +2297,15 @@
    "end": "2026-12-27",
    "place": "예림당아트홀",
    "age": "24개월 이상"
+  },
+  {
+   "id": "PF302462",
+   "title": "숲속 100층짜리 집 [서울 종로]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-06",
+   "end": "2027-02-14",
+   "place": "성균관대학교 새천년홀",
+   "age": "20개월 이상"
   },
   {
    "id": "PF301398",
