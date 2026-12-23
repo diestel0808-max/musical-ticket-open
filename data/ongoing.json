@@ -1,49 +1,54 @@
 {
- "updatedAt": "2026-12-23T22:46+09:00",
+ "updatedAt": "2026-12-24T01:35+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF308063",
-   "title": "CHRISTMAS EVE EVE",
-   "area": "",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "place": "거암아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308063_261203_102003.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308063",
+   "id": "PF307776",
+   "title": "오렌지 스카이",
+   "area": "대학로",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "place": "달밤엔씨어터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307776",
    "detail": {
-    "age": "만 7세 이상",
+    "age": "10세 이상",
     "child": "N",
-    "cast": "이응광, 존 아이젠, 다움, 이소영",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67467"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308540",
-   "title": "현혹 낭독공연",
-   "area": "",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "place": "성수아트홀(성수문화복지회관)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308540_261209_105711.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308540",
-   "detail": {
-    "age": "8세 이상",
-    "child": "N",
-    "cast": "차윤해, 이지연, 박민성, 홍륜희, 이종영, 김종현, 조현수 등",
+    "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
     "runtime": "1시간 40분",
     "links": [
      {
       "source": "nol",
       "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017502"
+      "url": "https://nol.yanolja.com/ticket/products/26017543"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/397304"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF308878",
+   "title": "굿바이, 네버랜드",
+   "area": "",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "place": "모두예술극장",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308878_261214_134722.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308878",
+   "detail": {
+    "age": "7세 이상",
+    "child": "N",
+    "cast": "이한길, 한소라, 정범진, 채승원, 이영석, 정현수, 안휘목 등",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "",
+      "name": "모두예술극장",
+      "url": "https://www.moduarttheater.or.kr/product/performance/253054"
      }
     ]
    }
@@ -1576,57 +1581,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF308878",
-   "title": "굿바이, 네버랜드",
-   "area": "",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "모두예술극장",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308878_261214_134722.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308878",
-   "detail": {
-    "age": "7세 이상",
-    "child": "N",
-    "cast": "이한길, 한소라, 정범진, 채승원, 이영석, 정현수, 안휘목 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "",
-      "name": "모두예술극장",
-      "url": "https://www.moduarttheater.or.kr/product/performance/253054"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307776",
-   "title": "오렌지 스카이",
-   "area": "대학로",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "place": "달밤엔씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307776",
-   "detail": {
-    "age": "10세 이상",
-    "child": "N",
-    "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017543"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/397304"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF309230",
    "title": "필로우맨",
    "area": "",
@@ -1849,6 +1803,15 @@
    "age": "24개월 이상"
   },
   {
+   "id": "PF305478",
+   "title": "베베핀, 두근두근 새친구 [서울 영등포]",
+   "reason": "아동·가족(제목)",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "place": "영등포아트홀",
+   "age": ""
+  },
+  {
    "id": "PF305121",
    "title": "빨간모자와 크리스마스",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1856,6 +1819,33 @@
    "end": "2026-12-27",
    "place": "경복궁아트홀",
    "age": "36개월 이상"
+  },
+  {
+   "id": "PF305108",
+   "title": "엄마가 유령이 되었어!",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-03-01",
+   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
+   "age": "전체 관람가"
+  },
+  {
+   "id": "PF304789",
+   "title": "한글용사 아이야 라이브ver. 달라도 친구야! [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-01-10",
+   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF304747",
+   "title": "콩쥐팥쥐 [서울 송파]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-24",
+   "end": "2027-01-31",
+   "place": "롯데월드",
+   "age": "24개월 이상"
   },
   {
    "id": "PF304181",
@@ -1896,11 +1886,11 @@
   {
    "id": "PF302780",
    "title": "소맥거핀: 찰칵! 세계여행 [서울]",
-   "reason": "상세 조회 실패(다음 수집 때 다시 확인)",
+   "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2026-12-12",
    "end": "2027-03-01",
    "place": "서울어린이대공원",
-   "age": ""
+   "age": "12개월 이상"
   },
   {
    "id": "PF302037",
@@ -2218,30 +2208,12 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF305478",
-   "title": "베베핀, 두근두근 새친구 [서울 영등포]",
-   "reason": "아동·가족(제목)",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "영등포아트홀",
-   "age": ""
-  },
-  {
    "id": "PF305384",
    "title": "호두까기인형 [서울 강남]",
    "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2026-12-26",
    "end": "2026-12-26",
    "place": "강남구민회관",
-   "age": "전체 관람가"
-  },
-  {
-   "id": "PF305108",
-   "title": "엄마가 유령이 되었어!",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-24",
-   "end": "2027-03-01",
-   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
    "age": "전체 관람가"
   },
   {
@@ -2252,24 +2224,6 @@
    "end": "2026-12-27",
    "place": "코엑스",
    "age": ""
-  },
-  {
-   "id": "PF304789",
-   "title": "한글용사 아이야 라이브ver. 달라도 친구야! [서울]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-24",
-   "end": "2027-01-10",
-   "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF304747",
-   "title": "콩쥐팥쥐 [서울 송파]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-24",
-   "end": "2027-01-31",
-   "place": "롯데월드",
-   "age": "24개월 이상"
   },
   {
    "id": "PF304631",
