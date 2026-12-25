@@ -1,35 +1,7 @@
 {
- "updatedAt": "2026-12-25T22:44+09:00",
+ "updatedAt": "2026-12-26T01:32+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF307776",
-   "title": "오렌지 스카이",
-   "area": "대학로",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "place": "달밤엔씨어터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307776",
-   "detail": {
-    "age": "10세 이상",
-    "child": "N",
-    "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
-    "runtime": "1시간 40분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017543"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/397304"
-     }
-    ]
-   }
-  },
   {
    "id": "PF308878",
    "title": "굿바이, 네버랜드",
@@ -110,6 +82,29 @@
       "source": "nol",
       "name": "NOL",
       "url": "https://nol.yanolja.com/ticket/products/26016391"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF309230",
+   "title": "필로우맨",
+   "area": "",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "place": "남산예술센터 드라마센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309230",
+   "detail": {
+    "age": "15세 이상",
+    "child": "N",
+    "cast": "박정윤, 김예린, 이세중, 손승우, 최하영, 남다현, 신현우",
+    "runtime": "2시간 45분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67561"
      }
     ]
    }
@@ -1581,29 +1576,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF309230",
-   "title": "필로우맨",
-   "area": "",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "place": "남산예술센터 드라마센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309230",
-   "detail": {
-    "age": "15세 이상",
-    "child": "N",
-    "cast": "박정윤, 김예린, 이세중, 손승우, 최하영, 남다현, 신현우",
-    "runtime": "2시간 45분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67561"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF307975",
    "title": "새벽의 서곡",
    "area": "",
@@ -1776,6 +1748,15 @@
    "age": "전체 관람가"
   },
   {
+   "id": "PF307401",
+   "title": "호두까기인형 [서울 노원]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "노원구민의전당(구. 노원구민회관)",
+   "age": "20개월 이상"
+  },
+  {
    "id": "PF306433",
    "title": "크리스마스 캐롤 [서울 용산]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1812,6 +1793,15 @@
    "age": ""
   },
   {
+   "id": "PF305384",
+   "title": "호두까기인형 [서울 강남]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "강남구민회관",
+   "age": "전체 관람가"
+  },
+  {
    "id": "PF305121",
    "title": "빨간모자와 크리스마스",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1828,6 +1818,15 @@
    "end": "2027-03-01",
    "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
    "age": "전체 관람가"
+  },
+  {
+   "id": "PF304935",
+   "title": "서경수 단독 콘서트, Da Capo: The 20th",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "place": "코엑스",
+   "age": ""
   },
   {
    "id": "PF304789",
@@ -2190,6 +2189,33 @@
    "age": ""
   },
   {
+   "id": "PF309047",
+   "title": "팥죽할머니와 호랑이 [서울 노원]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "place": "노원구민의전당(구. 노원구민회관)",
+   "age": "전체 관람가"
+  },
+  {
+   "id": "PF308882",
+   "title": "빨간모자 [서울 영등포]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "place": "롯데백화점 [영등포]",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF308690",
+   "title": "백설공주 [서울 강동]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "place": "강동구민회관",
+   "age": "전체 관람가"
+  },
+  {
    "id": "PF307900",
    "title": "나는 반딧불 [서울 강북]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -2199,13 +2225,13 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF307401",
-   "title": "호두까기인형 [서울 노원]",
+   "id": "PF307772",
+   "title": "고고다이노 곤충탐험대: 고고다이노가 작아졌어요 [서울 서대문]",
    "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "place": "노원구민의전당(구. 노원구민회관)",
-   "age": "20개월 이상"
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "place": "서대문문화체육회관",
+   "age": "전체 관람가"
   },
   {
    "id": "PF307325",
@@ -2215,6 +2241,33 @@
    "end": "2026-12-31",
    "place": "세종문화회관",
    "age": "12개월 이상"
+  },
+  {
+   "id": "PF306923",
+   "title": "하트방구 [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-01-31",
+   "place": "북아현아트홀",
+   "age": "전체 관람가"
+  },
+  {
+   "id": "PF306325",
+   "title": "멜로우TV: Run it up, 팀 나빠 [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "place": "소월아트홀 (성동문화회관)",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF306264",
+   "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-09",
+   "end": "2027-03-01",
+   "place": "올림픽공원",
+   "age": "24개월 이상"
   },
   {
    "id": "PF305916",
@@ -2242,24 +2295,6 @@
    "end": "2027-03-01",
    "place": "국립중앙박물관 극장 용",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF305384",
-   "title": "호두까기인형 [서울 강남]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "place": "강남구민회관",
-   "age": "전체 관람가"
-  },
-  {
-   "id": "PF304935",
-   "title": "서경수 단독 콘서트, Da Capo: The 20th",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "place": "코엑스",
-   "age": ""
   },
   {
    "id": "PF304631",
