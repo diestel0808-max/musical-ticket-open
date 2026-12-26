@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:00+09:00",
+ "updatedAt": "2026-12-27T00:40+09:00",
  "ok": true,
  "items": [
   {
@@ -59,6 +59,29 @@
       "source": "",
       "name": "타임티켓",
       "url": "https://timeticket.co.kr/product/7584"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF307975",
+   "title": "새벽의 서곡",
+   "area": "",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "place": "CTS아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307975_261202_112626.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307975",
+   "detail": {
+    "age": "전체 관람가",
+    "child": "N",
+    "cast": "",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "",
+      "name": "플레이티켓",
+      "url": "http://playticket.co.kr/nav/detail.html?idx=4825"
      }
     ]
    }
@@ -1576,29 +1599,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF307975",
-   "title": "새벽의 서곡",
-   "area": "",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "place": "CTS아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307975_261202_112626.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307975",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "",
-      "name": "플레이티켓",
-      "url": "http://playticket.co.kr/nav/detail.html?idx=4825"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF308666",
    "title": "범도 쇼케이스",
    "area": "",
@@ -1748,24 +1748,6 @@
    "age": "전체 관람가"
   },
   {
-   "id": "PF307401",
-   "title": "호두까기인형 [서울 노원]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "place": "노원구민의전당(구. 노원구민회관)",
-   "age": "20개월 이상"
-  },
-  {
-   "id": "PF306433",
-   "title": "크리스마스 캐롤 [서울 용산]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-12",
-   "end": "2026-12-26",
-   "place": "용산아트홀",
-   "age": "7세 이상"
-  },
-  {
    "id": "PF306323",
    "title": "두들팝 [서울 광진]",
    "reason": "오픈런",
@@ -1791,15 +1773,6 @@
    "end": "2026-12-27",
    "place": "영등포아트홀",
    "age": ""
-  },
-  {
-   "id": "PF305384",
-   "title": "호두까기인형 [서울 강남]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "place": "강남구민회관",
-   "age": "전체 관람가"
   },
   {
    "id": "PF305121",
@@ -1847,13 +1820,13 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF304280",
-   "title": "루돌프와 산타할아버지 [서울 강북]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
-   "place": "꿈의숲아트센터",
-   "age": "24개월 이상"
+   "id": "PF304631",
+   "title": "박소연, 루이스초이 듀오 콘서트 #1 TROST",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "place": "푸르지오아트홀",
+   "age": ""
   },
   {
    "id": "PF304181",
@@ -1881,15 +1854,6 @@
    "end": "2026-12-31",
    "place": "나루아트센터",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF303587",
-   "title": "호두까기 인형: 더 비기닝",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-04",
-   "end": "2026-12-26",
-   "place": "티켓링크 1975 씨어터(구.능동 어린이회관)",
-   "age": "36개월 이상"
   },
   {
    "id": "PF302780",
@@ -2245,20 +2209,20 @@
   {
    "id": "PF306923",
    "title": "하트방구 [서울]",
-   "reason": "상세 조회 실패(다음 수집 때 다시 확인)",
+   "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2027-01-09",
    "end": "2027-01-31",
    "place": "북아현아트홀",
-   "age": ""
+   "age": "전체 관람가"
   },
   {
    "id": "PF306325",
    "title": "멜로우TV: Run it up, 팀 나빠 [서울]",
-   "reason": "상세 조회 실패(다음 수집 때 다시 확인)",
+   "reason": "아동(KOPIS 아동공연 표시)",
    "start": "2027-01-09",
    "end": "2027-01-10",
    "place": "소월아트홀 (성동문화회관)",
-   "age": ""
+   "age": "24개월 이상"
   },
   {
    "id": "PF306264",
@@ -2295,15 +2259,6 @@
    "end": "2027-03-01",
    "place": "국립중앙박물관 극장 용",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF304631",
-   "title": "박소연, 루이스초이 듀오 콘서트 #1 TROST",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "place": "푸르지오아트홀",
-   "age": ""
   },
   {
    "id": "PF304555",
