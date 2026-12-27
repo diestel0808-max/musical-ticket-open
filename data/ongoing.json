@@ -1,137 +1,7 @@
 {
- "updatedAt": "2026-12-27T22:15+09:00",
+ "updatedAt": "2026-12-28T01:07+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF308878",
-   "title": "굿바이, 네버랜드",
-   "area": "",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "모두예술극장",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308878_261214_134722.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308878",
-   "detail": {
-    "age": "7세 이상",
-    "child": "N",
-    "cast": "이한길, 한소라, 정범진, 채승원, 이영석, 정현수, 안휘목 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "",
-      "name": "모두예술극장",
-      "url": "https://www.moduarttheater.or.kr/product/performance/253054"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307103",
-   "title": "비도크",
-   "area": "대학로",
-   "start": "2026-12-17",
-   "end": "2026-12-27",
-   "place": "공간아울",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307103_261120_142735.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307103",
-   "detail": {
-    "age": "10세 이상",
-    "child": "N",
-    "cast": "손슬기, 석우성, 김늘봄, 김성민",
-    "runtime": "1시간 30분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016739"
-     },
-     {
-      "source": "",
-      "name": "나눔티켓",
-      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14228"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1780428"
-     },
-     {
-      "source": "",
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7584"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307975",
-   "title": "새벽의 서곡",
-   "area": "",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "place": "CTS아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307975_261202_112626.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307975",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "",
-    "runtime": "2시간 30분",
-    "links": [
-     {
-      "source": "",
-      "name": "플레이티켓",
-      "url": "http://playticket.co.kr/nav/detail.html?idx=4825"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307109",
-   "title": "카라마조프 패러다임",
-   "area": "",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "place": "소극장 플랫폼74",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307109_261120_144613.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307109",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "이소혜, 김예린, 강한결, 이나래, 김유영, 신하늘",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016391"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF309230",
-   "title": "필로우맨",
-   "area": "",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "place": "남산예술센터 드라마센터",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309230",
-   "detail": {
-    "age": "15세 이상",
-    "child": "N",
-    "cast": "박정윤, 김예린, 이세중, 손승우, 최하영, 남다현, 신현우",
-    "runtime": "2시간 45분",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67561"
-     }
-    ]
-   }
-  },
   {
    "id": "PF308941",
    "title": "윈디시티",
@@ -1739,6 +1609,15 @@
  ],
  "excluded": [
   {
+   "id": "PF309499",
+   "title": "사춘기 LIVE CONCERT with 뷰렛",
+   "reason": "콘서트 등 뮤지컬 아님",
+   "start": "2026-12-28",
+   "end": "2027-01-25",
+   "place": "예그린씨어터",
+   "age": ""
+  },
+  {
    "id": "PF307713",
    "title": "구둣방 할아버지 [서울 금천]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1766,24 +1645,6 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF305478",
-   "title": "베베핀, 두근두근 새친구 [서울 영등포]",
-   "reason": "아동·가족(제목)",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "영등포아트홀",
-   "age": ""
-  },
-  {
-   "id": "PF305121",
-   "title": "빨간모자와 크리스마스",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "경복궁아트홀",
-   "age": "36개월 이상"
-  },
-  {
    "id": "PF305108",
    "title": "엄마가 유령이 되었어!",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1791,15 +1652,6 @@
    "end": "2027-03-01",
    "place": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어)",
    "age": "전체 관람가"
-  },
-  {
-   "id": "PF304935",
-   "title": "서경수 단독 콘서트, Da Capo: The 20th",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "place": "코엑스",
-   "age": ""
   },
   {
    "id": "PF304789",
@@ -1818,24 +1670,6 @@
    "end": "2027-01-31",
    "place": "롯데월드",
    "age": "24개월 이상"
-  },
-  {
-   "id": "PF304631",
-   "title": "박소연, 루이스초이 듀오 콘서트 #1 TROST",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "place": "푸르지오아트홀",
-   "age": ""
-  },
-  {
-   "id": "PF304181",
-   "title": "국립정동극장 예술단, 아리랑",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "국립정동극장",
-   "age": "5세 이상"
   },
   {
    "id": "PF304105",
@@ -1865,15 +1699,6 @@
    "age": "12개월 이상"
   },
   {
-   "id": "PF302607",
-   "title": "산타와 루돌프 [서울]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "place": "예림당아트홀",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF302037",
    "title": "바울: 사랑으로 걷다 [대학로]",
    "reason": "오픈런",
@@ -1901,24 +1726,6 @@
    "age": "36개월 이상"
   },
   {
-   "id": "PF300947",
-   "title": "산타와 루돌프 [서울 양천]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "한국방송회관 코바코홀 (구. 브로드홀)",
-   "age": "24개월 이상"
-  },
-  {
-   "id": "PF300101",
-   "title": "읽으면서 바로 써먹는: 어린이 감정표현 [서울 성동]",
-   "reason": "아동·가족(제목)",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "place": "소월아트홀 (성동문화회관)",
-   "age": ""
-  },
-  {
    "id": "PF298148",
    "title": "오즈의 크리스마스 [서울 송파]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1926,15 +1733,6 @@
    "end": "2026-12-31",
    "place": "송파어린이문화회관",
    "age": "30개월 이상"
-  },
-  {
-   "id": "PF296265",
-   "title": "옹알스 [대학로]",
-   "reason": "오픈런",
-   "start": "2026-08-15",
-   "end": "2026-12-27",
-   "place": "씨어터조이 (구. 마당세실극장)",
-   "age": ""
   },
   {
    "id": "PF295172",
@@ -1971,15 +1769,6 @@
    "end": "2026-12-31",
    "place": "틴틴홀",
    "age": ""
-  },
-  {
-   "id": "PF282162",
-   "title": "서울시뮤지컬단, 크리스마스 캐럴",
-   "reason": "아동(관람연령)",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "place": "세종문화회관",
-   "age": "만 4세 이상"
   },
   {
    "id": "PF276055",
@@ -2063,15 +1852,6 @@
    "age": ""
   },
   {
-   "id": "PF244959",
-   "title": "아기돼지삼형제: 늑대숲 또옹돼지 원정대 [대학로]",
-   "reason": "오픈런",
-   "start": "2024-07-14",
-   "end": "2026-12-27",
-   "place": "라온씨어터",
-   "age": ""
-  },
-  {
    "id": "PF242666",
    "title": "페인터즈 [서대문전용관]",
    "reason": "오픈런",
@@ -2141,15 +1921,6 @@
    "start": "2021-05-01",
    "end": "2026-12-31",
    "place": "에이치씨어터",
-   "age": ""
-  },
-  {
-   "id": "PF309499",
-   "title": "사춘기 LIVE CONCERT with 뷰렛",
-   "reason": "콘서트 등 뮤지컬 아님",
-   "start": "2026-12-28",
-   "end": "2027-01-25",
-   "place": "예그린씨어터",
    "age": ""
   },
   {
