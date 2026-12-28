@@ -1,7 +1,30 @@
 {
- "updatedAt": "2026-12-28T20:36+09:00",
+ "updatedAt": "2026-12-29T01:37+09:00",
  "ok": true,
  "items": [
+  {
+   "id": "PF308666",
+   "title": "범도 쇼케이스",
+   "area": "",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "place": "XSCALA(엑스칼라)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308666_261210_131638.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308666",
+   "detail": {
+    "age": "12세 이상",
+    "child": "N",
+    "cast": "김지훈, 최연동, 강정우, 김단이, 김무현, 이경욱, 이한밀 등",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67568"
+     }
+    ]
+   }
+  },
   {
    "id": "PF308941",
    "title": "윈디시티",
@@ -1468,29 +1491,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "PF308666",
-   "title": "범도 쇼케이스",
-   "area": "",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "place": "XSCALA(엑스칼라)",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308666_261210_131638.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308666",
-   "detail": {
-    "age": "12세 이상",
-    "child": "N",
-    "cast": "김지훈, 최연동, 강정우, 김단이, 김무현, 이경욱, 이한밀 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67568"
-     }
-    ]
-   }
-  },
   {
    "id": "PF306714",
    "title": "너 하나만 보여",
