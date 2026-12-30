@@ -1,49 +1,26 @@
 {
- "updatedAt": "2026-12-30T23:18+09:00",
+ "updatedAt": "2026-12-31T04:07+09:00",
  "ok": true,
  "items": [
   {
-   "id": "PF307792",
-   "title": "소현, 새벽을 연 자",
+   "id": "PF306459",
+   "title": "다이스 낭독공연",
    "area": "",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "place": "백암아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307792",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "place": "KT&G 상상마당 대치아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306459",
    "detail": {
-    "age": "8세 이상",
+    "age": "만 13세 이상",
     "child": "N",
-    "cast": "박주혁, 최영우, 전민지, 전하영, 김수빈, 박건우, 박범 등",
-    "runtime": "1시간 40분",
+    "cast": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
+    "runtime": "2시간",
     "links": [
      {
       "source": "nol",
       "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017095"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF308941",
-   "title": "윈디시티",
-   "area": "",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "place": "윤당아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308941",
-   "detail": {
-    "age": "만 9세 이상",
-    "child": "N",
-    "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
-    "runtime": "1시간 50분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26017665"
+      "url": "https://nol.yanolja.com/ticket/products/26016063"
      }
     ]
    }
@@ -1515,29 +1492,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF306459",
-   "title": "다이스 낭독공연",
-   "area": "",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "place": "KT&G 상상마당 대치아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306459",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016063"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF309301",
    "title": "실비아, 살다",
    "area": "",
@@ -1627,6 +1581,57 @@
       "source": "",
       "name": "클립서비스",
       "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79591"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF309560",
+   "title": "12: 26",
+   "area": "대학로",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "place": "보라 아트홀(구. 지구인아트홀)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309560_261224_152742.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309560",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "한채원, 차하린, 박유준, 성호진, 김소이",
+    "runtime": "1시간 20분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017947"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF309292",
+   "title": "오셀로와 이아고",
+   "area": "대학로",
+   "start": "2027-01-14",
+   "end": "2027-04-04",
+   "place": "NOL 씨어터 대학로 (구. 대학로뮤지컬센터)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309292_261221_105154.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309292",
+   "detail": {
+    "age": "14세 이상",
+    "child": "N",
+    "cast": "고훈정, 박규원, 박정원, 김지온, 양지원, 최석진, 홍승안 등",
+    "runtime": "1시간 30분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017782"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67711"
      }
     ]
    }
