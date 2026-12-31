@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-31T23:30+09:00",
- "ok": false,
+ "updatedAt": "2027-01-01T04:57+09:00",
+ "ok": true,
  "items": [
-  {
-   "id": "PF306459",
-   "title": "다이스 낭독공연",
-   "area": "",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "place": "KT&G 상상마당 대치아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306459",
-   "detail": {
-    "age": "만 13세 이상",
-    "child": "N",
-    "cast": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26016063"
-     }
-    ]
-   }
-  },
-  {
-   "id": "PF307133",
-   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
-   "area": "",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "place": "소극장 성북오름",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307133",
-   "detail": {
-    "age": "전체 관람가",
-    "child": "N",
-    "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
-    "runtime": "1시간 20분",
-    "links": [
-     {
-      "source": "nol",
-      "name": "NOL",
-      "url": "https://nol.yanolja.com/ticket/products/26015888"
-     },
-     {
-      "source": "",
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1769603"
-     }
-    ]
-   }
-  },
   {
    "id": "PF299346",
    "title": "렛미플라이",
@@ -1635,6 +1584,39 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF309153",
+   "title": "클래식",
+   "area": "",
+   "start": "2027-01-15",
+   "end": "2027-02-03",
+   "place": "이화여자대학교 삼성홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309153_261217_140827.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309153",
+   "detail": {
+    "age": "10세 이상",
+    "child": "N",
+    "cast": "이찬동, 나현우, 이상아, 김지연, 신동우, 한승윤, 고상호 등",
+    "runtime": "2시간 30분",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67596"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1811737"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79647"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -1655,15 +1637,6 @@
    "end": "2027-01-17",
    "place": "레미어린이극장 [금천]",
    "age": "전체 관람가"
-  },
-  {
-   "id": "PF307325",
-   "title": "드리머스",
-   "reason": "아동(관람연령)",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "place": "세종문화회관",
-   "age": "12개월 이상"
   },
   {
    "id": "PF306323",
@@ -1729,15 +1702,6 @@
    "age": ""
   },
   {
-   "id": "PF303978",
-   "title": "산타와 빈양말 [서울 광진]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-12-18",
-   "end": "2026-12-31",
-   "place": "나루아트센터",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF302780",
    "title": "소맥거핀: 찰칵! 세계여행 [서울]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1765,24 +1729,6 @@
    "age": ""
   },
   {
-   "id": "PF301113",
-   "title": "조선 마법사관 진준",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-11-07",
-   "end": "2026-12-31",
-   "place": "국립중앙박물관 극장 용",
-   "age": "36개월 이상"
-  },
-  {
-   "id": "PF298148",
-   "title": "오즈의 크리스마스 [서울 송파]",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-11-04",
-   "end": "2026-12-31",
-   "place": "송파어린이문화회관",
-   "age": "30개월 이상"
-  },
-  {
    "id": "PF295172",
    "title": "늦은 봄날",
    "reason": "오픈런",
@@ -1801,24 +1747,6 @@
    "age": ""
   },
   {
-   "id": "PF293005",
-   "title": "AI세계에서 살아남기",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2026-07-28",
-   "end": "2026-12-31",
-   "place": "더 서울라이티움 (갤러리아포레)",
-   "age": "12개월 이상"
-  },
-  {
-   "id": "PF286497",
-   "title": "김종욱 찾기 [대학로]",
-   "reason": "오픈런",
-   "start": "2026-03-07",
-   "end": "2026-12-31",
-   "place": "틴틴홀",
-   "age": ""
-  },
-  {
    "id": "PF276055",
    "title": "헝키쇼 (HUNKY SHOW)",
    "reason": "19세 이상",
@@ -1834,15 +1762,6 @@
    "start": "2025-08-28",
    "end": "2027-01-31",
    "place": "스폿라이트",
-   "age": ""
-  },
-  {
-   "id": "PF272938",
-   "title": "더 맨 얼라이브: 초이스",
-   "reason": "오픈런",
-   "start": "2025-01-15",
-   "end": "2026-12-31",
-   "place": "더 서울라이티움 (갤러리아포레)",
    "age": ""
   },
   {
@@ -1936,15 +1855,6 @@
    "age": ""
   },
   {
-   "id": "PF236349",
-   "title": "난타 [홍대]",
-   "reason": "오픈런",
-   "start": "2024-04-01",
-   "end": "2026-12-31",
-   "place": "홍대난타극장(구. 뮤직쇼웨딩 전용관)",
-   "age": ""
-  },
-  {
    "id": "PF235879",
    "title": "피노키오야 노올자~! [대학로]",
    "reason": "오픈런",
@@ -1960,15 +1870,6 @@
    "start": "2021-12-02",
    "end": "2027-03-31",
    "place": "명동난타극장",
-   "age": ""
-  },
-  {
-   "id": "PF233263",
-   "title": "인사이드 미",
-   "reason": "오픈런",
-   "start": "2024-01-03",
-   "end": "2026-12-31",
-   "place": "JTN 아트홀(구. 대학로예술마당)",
    "age": ""
   },
   {
@@ -2097,6 +1998,5 @@
    "place": "송파어린이문화회관",
    "age": "30개월 이상"
   }
- ],
- "error": "<urlopen error timed out>"
+ ]
 }
