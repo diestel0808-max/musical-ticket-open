@@ -1,6 +1,6 @@
 {
  "updatedAt": "2027-01-01T20:09+09:00",
- "ok": true,
+ "ok": false,
  "items": [
   {
    "id": "PF299346",
@@ -1998,5 +1998,6 @@
    "place": "송파어린이문화회관",
    "age": "30개월 이상"
   }
- ]
+ ],
+ "error": "HTTP Error 400: Bad Request"
 }
