@@ -1,7 +1,30 @@
 {
- "updatedAt": "2027-01-01T20:09+09:00",
- "ok": false,
+ "updatedAt": "2027-01-02T02:21+09:00",
+ "ok": true,
  "items": [
+  {
+   "id": "PF309301",
+   "title": "실비아, 살다",
+   "area": "",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "place": "예림당아트홀",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309301_261221_111435.png",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309301",
+   "detail": {
+    "age": "14세 이상",
+    "child": "N",
+    "cast": "주예리, 한유란, 김성현, 김나연, 김새하, 김수정, 서요한 등",
+    "runtime": "2시간",
+    "links": [
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67733"
+     }
+    ]
+   }
+  },
   {
    "id": "PF299346",
    "title": "렛미플라이",
@@ -1441,29 +1464,6 @@
  ],
  "upcoming": [
   {
-   "id": "PF309301",
-   "title": "실비아, 살다",
-   "area": "",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "place": "예림당아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309301_261221_111435.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309301",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "주예리, 한유란, 김성현, 김나연, 김새하, 김수정, 서요한 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67733"
-     }
-    ]
-   }
-  },
-  {
    "id": "PF308222",
    "title": "어느 겨울의 광장",
    "area": "대학로",
@@ -1617,6 +1617,62 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF308634",
+   "title": "모차르트!",
+   "area": "",
+   "start": "2027-01-16",
+   "end": "2027-03-14",
+   "place": "예술의전당 [서울]",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308634_261210_105428.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308634",
+   "detail": {
+    "age": "8세 이상",
+    "child": "N",
+    "cast": "박은태, 김준수, 조규현, 김지훈, 박시인, 허윤슬, 민영기 등",
+    "runtime": "2시간 50분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017078"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61507"
+     },
+     {
+      "source": "",
+      "name": "멜론티켓",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214417"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PF309805",
+   "title": "모태솔로 마법사",
+   "area": "",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "place": "대학로 무하아트센터",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309805_261230_125900.jpg",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309805",
+   "detail": {
+    "age": "만 12세 이상",
+    "child": "N",
+    "cast": "황지환, 황수빈, 정지아",
+    "runtime": "1시간",
+    "links": [
+     {
+      "source": "",
+      "name": "타임티켓",
+      "url": "https://timeticket.co.kr/product/7668"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -1666,6 +1722,15 @@
    "age": "24개월 이상"
   },
   {
+   "id": "PF305700",
+   "title": "폭풍우 치는 밤에",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-02",
+   "end": "2027-07-03",
+   "place": "올림픽공원",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF305108",
    "title": "엄마가 유령이 되었어!",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1690,6 +1755,15 @@
    "start": "2026-12-24",
    "end": "2027-01-31",
    "place": "롯데월드",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF304555",
+   "title": "건전지 엄마 [서울]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-02",
+   "end": "2027-02-28",
+   "place": "이화여자대학교 영산극장",
    "age": "24개월 이상"
   },
   {
@@ -1927,6 +2001,24 @@
    "age": "전체 관람가"
   },
   {
+   "id": "PF307529",
+   "title": "어른동생",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-16",
+   "end": "2027-03-01",
+   "place": "광복극장",
+   "age": "24개월 이상"
+  },
+  {
+   "id": "PF307181",
+   "title": "호두까기인형 [서울 구로]",
+   "reason": "아동(KOPIS 아동공연 표시)",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "place": "구로구민회관",
+   "age": "24개월 이상"
+  },
+  {
    "id": "PF306923",
    "title": "하트방구 [서울]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1954,15 +2046,6 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF305700",
-   "title": "폭풍우 치는 밤에",
-   "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2027-01-02",
-   "end": "2027-07-03",
-   "place": "올림픽공원",
-   "age": "24개월 이상"
-  },
-  {
    "id": "PF305630",
    "title": "넘버블록스 시즌2: 자이언트 랜드를 찾아서 [서울]",
    "reason": "아동(KOPIS 아동공연 표시)",
@@ -1972,13 +2055,13 @@
    "age": "24개월 이상"
   },
   {
-   "id": "PF304555",
-   "title": "건전지 엄마 [서울]",
+   "id": "PF305102",
+   "title": "공룡 어드벤처 [서울 강남]",
    "reason": "아동(KOPIS 아동공연 표시)",
-   "start": "2027-01-02",
-   "end": "2027-02-28",
-   "place": "이화여자대학교 영산극장",
-   "age": "24개월 이상"
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "place": "KT&G 상상마당 대치아트홀",
+   "age": "전체 관람가"
   },
   {
    "id": "PF302462",
@@ -1998,6 +2081,5 @@
    "place": "송파어린이문화회관",
    "age": "30개월 이상"
   }
- ],
- "error": "HTTP Error 400: Bad Request"
+ ]
 }
