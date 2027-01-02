@@ -1,30 +1,7 @@
 {
- "updatedAt": "2027-01-02T22:41+09:00",
+ "updatedAt": "2027-01-03T01:14+09:00",
  "ok": true,
  "items": [
-  {
-   "id": "PF309301",
-   "title": "실비아, 살다",
-   "area": "",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "place": "예림당아트홀",
-   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF309301_261221_111435.png",
-   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309301",
-   "detail": {
-    "age": "14세 이상",
-    "child": "N",
-    "cast": "주예리, 한유란, 김성현, 김나연, 김새하, 김수정, 서요한 등",
-    "runtime": "2시간",
-    "links": [
-     {
-      "source": "ticketlink",
-      "name": "티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/67733"
-     }
-    ]
-   }
-  },
   {
    "id": "PF299346",
    "title": "렛미플라이",
@@ -1673,6 +1650,49 @@
      }
     ]
    }
+  },
+  {
+   "id": "PF308733",
+   "title": "이상한 변호사 우영우",
+   "area": "",
+   "start": "2027-01-17",
+   "end": "2027-02-06",
+   "place": "티켓링크 1975 씨어터(구.능동 어린이회관)",
+   "image": "https://kopis.or.kr/upload/pfmPoster/PF_PF308733_261211_105556.gif",
+   "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308733",
+   "detail": {
+    "age": "8세 이상",
+    "child": "N",
+    "cast": "김이후, 홍나현, 이재환, 원형훈, 송정식, 양승리, 김보미 등",
+    "runtime": "2시간 40분",
+    "links": [
+     {
+      "source": "nol",
+      "name": "NOL",
+      "url": "https://nol.yanolja.com/ticket/products/26017428"
+     },
+     {
+      "source": "ticketlink",
+      "name": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/67171"
+     },
+     {
+      "source": "yes24",
+      "name": "예스24",
+      "url": "https://ticket.yes24.com/Perf/61526"
+     },
+     {
+      "source": "",
+      "name": "네이버N예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1804763"
+     },
+     {
+      "source": "",
+      "name": "클립서비스",
+      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79613"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
@@ -1791,15 +1811,6 @@
    "start": "2026-11-19",
    "end": "2027-01-30",
    "place": "명륜아트홀",
-   "age": ""
-  },
-  {
-   "id": "PF301985",
-   "title": "DRAG in 혜화 (드랙인혜화)",
-   "reason": "오픈런",
-   "start": "2026-10-09",
-   "end": "2027-01-02",
-   "place": "뮤지컬펍 커튼콜",
    "age": ""
   },
   {
