@@ -1,20 +1,20 @@
 {
- "updatedAt": "2027-01-02T11:42+09:00",
+ "updatedAt": "2027-01-02T15:12+09:00",
  "sources": {
   "nol": {
    "ok": true,
    "count": 8,
-   "at": "2027-01-02T11:42+09:00"
+   "at": "2027-01-02T15:12+09:00"
   },
   "ticketlink": {
    "ok": true,
    "count": 7,
-   "at": "2027-01-02T11:42+09:00"
+   "at": "2027-01-02T15:12+09:00"
   },
   "yes24": {
    "ok": true,
    "count": 80,
-   "at": "2027-01-02T11:42+09:00"
+   "at": "2027-01-02T15:12+09:00"
   }
  },
  "items": [
@@ -1573,7 +1573,7 @@
     "end": "2026-11-29"
    },
    "firstSeenAt": "2026-10-27T18:15+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "59239",
    "age": "8세 이상 (미취학 아동 관람불가)",
@@ -1666,7 +1666,7 @@
     "end": "2026-11-29"
    },
    "firstSeenAt": "2026-10-27T18:15+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "59239",
    "age": "8세 이상 (미취학 아동 관람불가)",
@@ -1714,7 +1714,7 @@
     "end": "2026-12-27"
    },
    "firstSeenAt": "2026-10-27T17:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60863",
    "age": "14세 이상 관람가",
@@ -1816,7 +1816,7 @@
    "round": "",
    "roundPeriod": null,
    "firstSeenAt": "2026-10-28T23:43+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60916",
    "age": "전체관람가",
@@ -2000,7 +2000,7 @@
     "end": "2026-12-20"
    },
    "firstSeenAt": "2026-10-30T14:48+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60940",
    "age": "12세 이상 (초등학교 5학년 이상 관람 가능 /",
@@ -2067,7 +2067,7 @@
     "end": "2026-12-20"
    },
    "firstSeenAt": "2026-10-30T14:48+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "59852",
    "age": "8세 이상 관람가",
@@ -2256,7 +2256,7 @@
     "end": "2026-12-13"
    },
    "firstSeenAt": "2026-10-28T23:43+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60967",
    "age": "14세 이상 관람가 (2026년 공연 기준 2013년 포함 이전 출생자 관람 가능)",
@@ -2537,7 +2537,7 @@
     "end": "2027-01-03"
    },
    "firstSeenAt": "2026-11-03T12:29+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
@@ -2560,7 +2560,7 @@
    "round": "",
    "roundPeriod": null,
    "firstSeenAt": "2026-11-06T15:44+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60974",
    "age": "",
@@ -2627,7 +2627,7 @@
     "end": "2027-01-10"
    },
    "firstSeenAt": "2026-11-04T11:21+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60484",
    "age": "14세 이상 관람가 (2026년 기준 2013년생 포함 이전 출생자 / 2027년 기준 2014년생 포함 이",
@@ -2650,7 +2650,7 @@
    "round": "",
    "roundPeriod": null,
    "firstSeenAt": "2026-11-06T15:44+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60974",
    "age": "",
@@ -2724,7 +2724,7 @@
     "end": "2026-12-27"
    },
    "firstSeenAt": "2026-11-05T15:46+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60316",
    "age": "중학생 이상 관람가",
@@ -2812,7 +2812,7 @@
     "end": "2027-01-16"
    },
    "firstSeenAt": "2026-10-27T17:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "age": "중학생 이상 관람가(2026년 기준 : 2013년 포함 이전 출생자 / 2027년 기준: 2014년 포함 이",
    "mentionsMusical": true,
@@ -2858,7 +2858,7 @@
     "end": "2027-01-24"
    },
    "firstSeenAt": "2026-10-27T17:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "age": "중학생 이상 관람가(2027년 기준, 2014년 포함 이전 출생자)",
    "mentionsMusical": true,
@@ -2929,7 +2929,7 @@
     "end": "2027-01-03"
    },
    "firstSeenAt": "2026-11-05T15:46+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "age": "14세 이상 (중학생 이상 관람가)",
    "mentionsMusical": true,
@@ -2957,7 +2957,7 @@
    "age": "8세 이상 관람가(2027년 기준, 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-10T13:08+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60521"
   },
@@ -3189,7 +3189,7 @@
     "end": "2027-01-03"
    },
    "firstSeenAt": "2026-11-06T15:44+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60128",
    "age": "8세 이상 관람가 (2026년 기준 2019년 포함 이전 출생자, 2027년 기준 2020년 포함 이전 출생",
@@ -3300,7 +3300,7 @@
    "age": "만 7세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-09T10:45+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "59734"
   },
@@ -3326,7 +3326,7 @@
    "age": "15세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-10T16:17+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60772"
   },
@@ -3593,7 +3593,7 @@
    "age": "14세 이상 관람가 (2026년 공연 기준, 2013년생 포함 이전 출생자 / 2027년 공연 기준, 201",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-12T12:02+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61187"
   },
@@ -3661,7 +3661,7 @@
    "age": "만 12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-13T11:38+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61212"
   },
@@ -3708,7 +3708,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-13T11:38+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -3818,7 +3818,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-13T11:38+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -3868,7 +3868,7 @@
    "age": "14세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-12T12:02+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60967"
   },
@@ -4020,7 +4020,7 @@
    "age": "8세 이상(미취학아동 관람불가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-16T15:28+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60933"
   },
@@ -4046,7 +4046,7 @@
    "age": "8세 이상 관람가(2026년 기준, 2019년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-16T15:28+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60521"
   },
@@ -4222,7 +4222,7 @@
    "age": "8세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-19T16:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "59852"
   },
@@ -4290,7 +4290,7 @@
    "age": "8세 이상 관람가(2019년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-16T11:11+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "58563"
   },
@@ -4337,7 +4337,7 @@
    "age": "초등학생 이상 관람가(2026년 기준, 2019년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-17T13:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61042"
   },
@@ -4384,7 +4384,7 @@
    "age": "중학생 이상 관람가(2027년 기준, 2014년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-17T13:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61037"
   },
@@ -4455,7 +4455,7 @@
    "age": "12세 이상 (초등학교 5학년 이상 관람 가능 / 2026 공연 기준 2015년생 포함 이전 출생자 관람 가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-21T12:14+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60940"
   },
@@ -4505,7 +4505,7 @@
    "age": "14세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-24T18:53+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60863"
   },
@@ -4690,7 +4690,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-26T13:10+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60316"
   },
@@ -4761,7 +4761,7 @@
    "age": "14세 이상 (중학생 이상 관람가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-26T15:39+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61103"
   },
@@ -4967,7 +4967,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-11-30T17:20+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61407"
   },
@@ -5059,7 +5059,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T10:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -5124,7 +5124,7 @@
    "age": "8세 이상(미취학아동 관람불가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-03T16:16+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60933"
   },
@@ -5195,7 +5195,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T10:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -5410,7 +5410,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-03T11:22+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61028"
   },
@@ -5508,7 +5508,7 @@
    "age": "초등학생 이상 관람가 (2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61526"
   },
@@ -5534,7 +5534,7 @@
    "age": "초등학생 이상 관람가 (미취학 입장불가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-07T17:09+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61461"
   },
@@ -5605,7 +5605,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-03T16:16+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61544"
   },
@@ -5631,7 +5631,7 @@
    "age": "",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60836"
   },
@@ -5702,7 +5702,7 @@
    "age": "8세 이상 관람가 (2026년 기준 2019년 포함 이전 출생자, 2027년 기준 2020년 포함 이전 출생",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60128"
   },
@@ -5728,7 +5728,7 @@
    "age": "14세 이상 관람가 (2026년 공연 기준, 2013년생 포함 이전 출생자 / 2027년 공연 기준, 201",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-07T17:09+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61187"
   },
@@ -5778,7 +5778,7 @@
    "age": "",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-04T20:04+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60836"
   },
@@ -5801,7 +5801,7 @@
    "age": "",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-08T16:44+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61549"
   },
@@ -5977,7 +5977,7 @@
    "age": "14세 이상 관람가 (2027년 공연 기준 2014년 포함 이전 출생자 관람 가능)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-10T19:26+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60967"
   },
@@ -6132,7 +6132,7 @@
    "age": "14세 이상 관람가 (2026년 기준 2013년생 포함 이전 출생자 / 2027년 기준 2014년생 포함 이",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-11T14:57+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60484"
   },
@@ -6296,7 +6296,7 @@
    "age": "12세 이상 (초등학교 5학년 이상 관람 가능 /",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-15T15:34+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60940"
   },
@@ -6409,7 +6409,7 @@
    "age": "15세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-14T23:03+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60772"
   },
@@ -6453,7 +6453,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-15T19:08+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61641"
   },
@@ -6476,7 +6476,7 @@
    "age": "8세 이상 관람가 (2027년 기준 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-16T14:59+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61609"
   },
@@ -6520,7 +6520,7 @@
    "age": "8세 이상 관람가 (2027년 기준 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-16T14:59+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61611"
   },
@@ -6564,7 +6564,7 @@
    "age": "8세 이상 관람가 (2027년 기준 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-16T14:59+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61612"
   },
@@ -6772,7 +6772,7 @@
    "age": "14세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-18T18:39+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61669"
   },
@@ -6843,7 +6843,7 @@
    "age": "8세 이상 관람가(2019년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-14T12:50+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "58563"
   },
@@ -6866,7 +6866,7 @@
    "age": "만 12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-21T10:17+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61212"
   },
@@ -6982,7 +6982,7 @@
    "age": "14세 이상 (중학생 이상 관람가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-17T14:51+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61103"
   },
@@ -7029,7 +7029,7 @@
    "age": "8세 이상 관람가(2027년 기준, 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-15T15:34+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60521"
   },
@@ -7160,7 +7160,7 @@
    "age": "8세 이상(미취학아동 관람불가)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-23T14:59+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60933"
   },
@@ -7231,7 +7231,7 @@
    "age": "8세 이상 관람가 (2026년 기준 2019년 포함 이전 출생자, 2027년 기준 2020년 포함 이전 출생",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-22T12:20+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60128"
   },
@@ -7257,7 +7257,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-24T15:02+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61028"
   },
@@ -7283,7 +7283,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-28T20:35+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -7447,7 +7447,7 @@
    "age": "12세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-28T20:35+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60658"
   },
@@ -7497,7 +7497,7 @@
    "age": "14세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-28T15:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60863"
   },
@@ -7583,7 +7583,7 @@
    "age": "중학생 이상 관람가(2027년 기준, 2014년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-21T14:39+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "61037"
   },
@@ -7693,7 +7693,7 @@
    "age": "14세 이상 관람가 (2026년 기준 2013년생 포함 이전 출생자 / 2027년 기준 2014년생 포함 이",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-28T15:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "ticketlink:66923",
@@ -7717,7 +7717,7 @@
    "age": "15세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19042",
@@ -7741,7 +7741,7 @@
    "age": "14세 이상 관람가 (2026년 기준 2013년생 포함 이전 출생자 / 2027년 기준 2014년생 포함 이",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-28T15:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60484"
   },
@@ -7767,7 +7767,7 @@
    "age": "15세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60772"
   },
@@ -7793,7 +7793,7 @@
    "age": "14세 이상 관람가 (2027년 공연 기준 2014년 포함 이전 출생자 관람 가능)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19050",
@@ -7817,7 +7817,7 @@
    "age": "14세 이상 관람가 (2027년 공연 기준 2014년 포함 이전 출생자 관람 가능)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-30T11:43+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60967"
   },
@@ -7843,7 +7843,7 @@
    "age": "만 13세 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-31T11:45+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "nol:16293-44008",
@@ -7864,7 +7864,7 @@
    "age": "13세 이상 관람가능",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-29T16:05+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "nol:16284-44042",
@@ -7885,7 +7885,7 @@
    "age": "8세이상 관람가능",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-30T11:43+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "nol:16300-44033",
@@ -7906,7 +7906,7 @@
    "age": "14세 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19040",
@@ -7930,7 +7930,7 @@
    "age": "초등학생 이상 관람가(2027년 기준, 2020년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-28T15:30+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7
   },
   {
@@ -7952,7 +7952,7 @@
    "age": "만 13세이상",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-21T14:39+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19014",
@@ -7976,7 +7976,7 @@
    "age": "만 13세 이상(2027년도 기준 2014년 포함 이전 출생자 관람 가능)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-21T14:39+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7
   },
   {
@@ -7998,7 +7998,7 @@
    "age": "15세이상",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-30T11:43+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19052",
@@ -8019,7 +8019,7 @@
    "age": "8세 이상 관람가(2019년 포함 이전 출생자)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-31T11:45+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7
   },
   {
@@ -8044,7 +8044,7 @@
    "age": "10세 이상",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-31T15:19+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "yes24:19060",
@@ -8068,7 +8068,7 @@
    "age": "",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-31T15:19+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00",
+   "lastSeenAt": "2027-01-02T15:12+09:00",
    "detailV": 7,
    "perfId": "60836"
   },
@@ -8094,7 +8094,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-31T15:19+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "ticketlink:66943",
@@ -8118,7 +8118,7 @@
    "age": "중학생 이상 관람가",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-31T15:19+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "nol:16301-44035",
@@ -8139,7 +8139,7 @@
    "age": "8세이상 관람가능",
    "mentionsMusical": null,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   },
   {
    "id": "ticketlink:66922",
@@ -8160,7 +8160,7 @@
    "age": "8세 이상 관람가 (2020년 포함 이전 출생자 관람가능)",
    "mentionsMusical": true,
    "firstSeenAt": "2026-12-30T15:24+09:00",
-   "lastSeenAt": "2027-01-02T11:42+09:00"
+   "lastSeenAt": "2027-01-02T15:12+09:00"
   }
  ]
 }
